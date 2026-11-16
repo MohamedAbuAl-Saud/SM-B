@@ -70,7 +70,10 @@ export const About: React.FC<AboutProps> = ({ language }) => {
 
   return (
     <section id="about" className="py-24 bg-black relative border-t border-zinc-900 overflow-hidden">
-      <div className="absolute top-1/2 left-0 w-80 h-80 bg-[#FF2638]/5 rounded-full blur-3xl pointer-events-none" />
+      <div
+        className="absolute top-1/2 left-0 w-80 h-80 rounded-full pointer-events-none"
+        style={{ background: 'radial-gradient(circle, rgba(255,38,56,0.06) 0%, transparent 70%)' }}
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
@@ -94,13 +97,13 @@ export const About: React.FC<AboutProps> = ({ language }) => {
                 <img
                   src="/about_cyber_learner_1794421080619.jpg"
                   alt="Cybersecurity Research Environment"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  loading="lazy"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80" />
               </div>
 
-              <div className="p-4 bg-black/60 backdrop-blur-md border-t border-zinc-900 flex items-center justify-between">
+              <div className="p-4 bg-black/85 border-t border-zinc-900 flex items-center justify-between">
                 <div className="flex items-center gap-2">
                   <Terminal className="w-4 h-4 text-[#FF2638]" />
                   <span className="text-xs font-mono-data text-white">

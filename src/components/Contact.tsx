@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Language } from '../types';
-import { Send, Github, ExternalLink, Copy, Check, MessageSquare } from 'lucide-react';
+import { ExternalLink, Copy, Check } from 'lucide-react';
 
 interface ContactProps {
   language: Language;
@@ -103,14 +103,14 @@ export const Contact: React.FC<ContactProps> = ({ language }) => {
           </p>
         </div>
 
-        {/* 4 Cards: Telegram, TikTok, GitHub, WhatsApp on Pure Black */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* 5 Cards: Telegram, TikTok, GitHub, TryHackMe, WhatsApp on Pure Black */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
           
           {/* Telegram */}
           <div className="p-6 rounded-2xl cyber-glass-box flex flex-col justify-between group">
             <div>
-              <div className="w-12 h-12 rounded-full bg-[#229ED9]/15 border border-[#229ED9]/50 flex items-center justify-center mb-4 shadow-[0_0_15px_rgba(34,158,217,0.3)]">
-                <Send className="w-5 h-5 text-[#229ED9]" />
+              <div className="w-12 h-12 rounded-full bg-[#229ED9]/15 border border-[#229ED9]/50 flex items-center justify-center mb-4 p-2.5 shadow-[0_0_15px_rgba(34,158,217,0.3)] overflow-hidden">
+                <img src="/icons/telegram.svg" alt="Telegram Official Logo" className="w-full h-full object-contain rounded-full" />
               </div>
               <h3 className="text-base font-bold text-white group-hover:text-[#229ED9] transition-colors">
                 {t.channels[0].name}
@@ -139,10 +139,8 @@ export const Contact: React.FC<ContactProps> = ({ language }) => {
           {/* TikTok */}
           <div className="p-6 rounded-2xl cyber-glass-box flex flex-col justify-between group">
             <div>
-              <div className="w-12 h-12 rounded-full bg-[#FF2638]/15 border border-[#FF2638]/50 flex items-center justify-center mb-4 shadow-[0_0_15px_rgba(255,38,56,0.3)]">
-                <svg className="w-5 h-5 fill-current text-[#FF2638]" viewBox="0 0 24 24">
-                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.12V9.32a6.32 6.32 0 0 0-.86-.06A6.34 6.34 0 0 0 3.1 15.6a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.5a8.28 8.28 0 0 0 4.81 1.54V6.69h-1z" />
-                </svg>
+              <div className="w-12 h-12 rounded-full bg-[#FF2638]/15 border border-[#FF2638]/50 flex items-center justify-center mb-4 p-2.5 shadow-[0_0_15px_rgba(255,38,56,0.3)] overflow-hidden">
+                <img src="/icons/tiktok.svg" alt="TikTok Official Logo" className="w-full h-full object-contain rounded-full" />
               </div>
               <h3 className="text-base font-bold text-white group-hover:text-[#FF2638] transition-colors">
                 {t.channels[1].name}
@@ -171,8 +169,8 @@ export const Contact: React.FC<ContactProps> = ({ language }) => {
           {/* GitHub */}
           <div className="p-6 rounded-2xl cyber-glass-box flex flex-col justify-between group">
             <div>
-              <div className="w-12 h-12 rounded-full bg-white/15 border border-white/30 flex items-center justify-center mb-4 shadow-[0_0_15px_rgba(255,255,255,0.2)]">
-                <Github className="w-5 h-5 text-white" />
+              <div className="w-12 h-12 rounded-full bg-white/15 border border-white/30 flex items-center justify-center mb-4 p-2.5 shadow-[0_0_15px_rgba(255,255,255,0.2)] overflow-hidden">
+                <img src="/icons/github.svg" alt="GitHub Official Logo" className="w-full h-full object-contain rounded-full" />
               </div>
               <h3 className="text-base font-bold text-white group-hover:text-white transition-colors">
                 {t.channels[2].name}
@@ -198,11 +196,41 @@ export const Contact: React.FC<ContactProps> = ({ language }) => {
             </div>
           </div>
 
+          {/* TryHackMe */}
+          <div className="p-6 rounded-2xl cyber-glass-box flex flex-col justify-between group">
+            <div>
+              <div className="w-12 h-12 rounded-full bg-[#FF2638]/15 border border-[#FF2638]/50 flex items-center justify-center mb-4 p-2.5 shadow-[0_0_15px_rgba(255,38,56,0.3)] overflow-hidden">
+                <img src="/icons/tryhackme.svg" alt="TryHackMe Official Logo" className="w-full h-full object-contain rounded-full" />
+              </div>
+              <h3 className="text-base font-bold text-white group-hover:text-[#FF2638] transition-colors">
+                {language === 'en' ? 'TryHackMe' : 'تراي هاك مي (TryHackMe)'}
+              </h3>
+              <div className="text-xs font-mono-data text-[#FF2638] mt-0.5 mb-2 truncate">
+                Mohamed.Abu.AlSaud
+              </div>
+              <p className="text-xs text-[#9CA3AF] leading-relaxed">
+                {language === 'en' ? 'Practical Labs & Cyber Challenges' : 'مختبرات وتحديات الاختراق العملية'}
+              </p>
+            </div>
+
+            <div className="mt-6 pt-4 border-t border-zinc-900">
+              <a
+                href="https://tryhackme.com/p/Mohamed.Abu.AlSaud?utm_campaign=social_share&utm_medium=social&utm_content=profile&utm_source=copy&cardVersion=ac1eb3e5113b&share_date=2026-11-15&sharerId=66d6345933235c9be06c4746"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-2.5 px-3 rounded-full bg-black hover:bg-[#FF2638] hover:text-white border border-zinc-800 text-xs font-bold text-white transition-all flex items-center justify-center gap-1.5 shadow-md"
+              >
+                <span>{t.openProfile}</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+
           {/* WhatsApp: Exact identifier "@A_Y_TRMS", no fabricated phone number */}
           <div className="p-6 rounded-2xl cyber-glass-box flex flex-col justify-between group">
             <div>
-              <div className="w-12 h-12 rounded-full bg-emerald-500/15 border border-emerald-500/50 flex items-center justify-center mb-4 shadow-[0_0_15px_rgba(16,185,129,0.3)]">
-                <MessageSquare className="w-5 h-5 text-emerald-400" />
+              <div className="w-12 h-12 rounded-full bg-emerald-500/15 border border-emerald-500/50 flex items-center justify-center mb-4 p-2.5 shadow-[0_0_15px_rgba(16,185,129,0.3)] overflow-hidden">
+                <img src="/icons/whatsapp.svg" alt="WhatsApp Official Logo" className="w-full h-full object-contain rounded-full" />
               </div>
               <h3 className="text-base font-bold text-white group-hover:text-emerald-400 transition-colors">
                 WhatsApp

@@ -28,7 +28,10 @@ export const GoalsVision: React.FC<GoalsVisionProps> = ({ language }) => {
   return (
     <section className="py-24 bg-black relative border-t border-zinc-900 overflow-hidden">
       {/* Background glow */}
-      <div className="absolute top-1/2 right-1/4 w-96 h-96 bg-[#FF2638]/5 rounded-full blur-3xl pointer-events-none" />
+      <div
+        className="absolute top-1/2 right-1/4 w-96 h-96 rounded-full pointer-events-none"
+        style={{ background: 'radial-gradient(circle, rgba(255,38,56,0.06) 0%, transparent 70%)' }}
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
@@ -50,7 +53,7 @@ export const GoalsVision: React.FC<GoalsVisionProps> = ({ language }) => {
           {ambitionsList.map((item, index) => (
             <div
               key={index}
-              className="p-5 rounded-xl bg-zinc-950 border border-zinc-900 hover:border-[#FF2638]/50 transition-colors flex items-start gap-4 group"
+              className="p-5 rounded-xl cyber-glass-box flex items-start gap-4 group"
             >
               <div className="w-8 h-8 rounded-lg bg-black border border-zinc-800 flex items-center justify-center shrink-0 mt-0.5">
                 <span className="text-xs font-mono-data text-[#FF2638] font-bold">
@@ -74,8 +77,8 @@ export const GoalsVision: React.FC<GoalsVisionProps> = ({ language }) => {
             <img
               src="/quote_timeline_cyber_bg_1794429108432.jpg"
               alt="Cyber Timeline Trajectory"
-              className="w-full h-full object-cover object-center opacity-45 group-hover:opacity-55 transition-opacity duration-700"
-              loading="lazy"
+              className="w-full h-full object-cover object-center opacity-45 group-hover:opacity-55 transition-opacity duration-300"
+              decoding="async"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/75 to-black/45" />
             <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-transparent to-black/85" />

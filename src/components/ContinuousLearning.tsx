@@ -91,7 +91,7 @@ export const ContinuousLearning: React.FC<ContinuousLearningProps> = ({ language
         </div>
 
         {/* Core Statement Box */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-zinc-950 border border-zinc-900 mb-8 shadow-xl">
+        <div className="p-6 sm:p-8 rounded-2xl cyber-glass-box mb-8">
           <p className="text-base sm:text-lg text-[#F3F4F6] leading-relaxed font-normal">
             "{t.statement}"
           </p>
@@ -116,7 +116,7 @@ export const ContinuousLearning: React.FC<ContinuousLearningProps> = ({ language
             return (
               <div
                 key={index}
-                className="p-5 rounded-xl bg-zinc-950 border border-zinc-900 hover:border-[#FF2638]/50 transition-all duration-200 flex flex-col justify-between"
+                className="p-5 rounded-xl cyber-glass-box flex flex-col justify-between"
               >
                 <div>
                   <div className="w-9 h-9 rounded-lg bg-black border border-zinc-800 flex items-center justify-center mb-3">

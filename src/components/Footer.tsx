@@ -1,7 +1,7 @@
 import React from 'react';
 import { SMLogo } from './SMLogo';
 import { Language } from '../types';
-import { Send, Github, Shield, Terminal, ArrowUp } from 'lucide-react';
+import { ArrowUp } from 'lucide-react';
 
 interface FooterProps {
   language: Language;
@@ -69,11 +69,23 @@ export const Footer: React.FC<FooterProps> = ({ language }) => {
               href="https://github.com/mohamedabual-saud"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-zinc-950 border border-zinc-800 text-[#9CA3AF] hover:text-white hover:border-[#FF2638] hover:shadow-[0_0_15px_rgba(255,38,56,0.3)] transition-all flex items-center justify-center"
+              className="w-10 h-10 rounded-full bg-zinc-950 border border-zinc-800 hover:border-white hover:shadow-[0_0_15px_rgba(255,255,255,0.25)] transition-all flex items-center justify-center p-2 overflow-hidden"
               title="GitHub"
               aria-label="GitHub Profile"
             >
-              <Github className="w-4 h-4" />
+              <img src="/icons/github.svg" alt="GitHub" className="w-full h-full object-contain rounded-full" />
+            </a>
+
+            {/* TryHackMe */}
+            <a
+              href="https://tryhackme.com/p/Mohamed.Abu.AlSaud?utm_campaign=social_share&utm_medium=social&utm_content=profile&utm_source=copy&cardVersion=ac1eb3e5113b&share_date=2026-11-15&sharerId=66d6345933235c9be06c4746"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 rounded-full bg-zinc-950 border border-zinc-800 hover:border-[#FF2638] hover:shadow-[0_0_15px_rgba(255,38,56,0.3)] transition-all flex items-center justify-center p-2 overflow-hidden"
+              title="TryHackMe: Mohamed.Abu.AlSaud"
+              aria-label="TryHackMe Profile"
+            >
+              <img src="/icons/tryhackme.svg" alt="TryHackMe" className="w-full h-full object-contain rounded-full" />
             </a>
 
             {/* Telegram */}
@@ -81,11 +93,11 @@ export const Footer: React.FC<FooterProps> = ({ language }) => {
               href="https://t.me/A_Y_TR"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-zinc-950 border border-zinc-800 text-[#9CA3AF] hover:text-[#229ED9] hover:border-[#229ED9] hover:shadow-[0_0_15px_rgba(34,158,217,0.3)] transition-all flex items-center justify-center"
+              className="w-10 h-10 rounded-full bg-zinc-950 border border-zinc-800 hover:border-[#229ED9] hover:shadow-[0_0_15px_rgba(34,158,217,0.3)] transition-all flex items-center justify-center p-2 overflow-hidden"
               title="Telegram"
               aria-label="Telegram Channel"
             >
-              <Send className="w-4 h-4" />
+              <img src="/icons/telegram.svg" alt="Telegram" className="w-full h-full object-contain rounded-full" />
             </a>
 
             {/* TikTok */}
@@ -93,13 +105,11 @@ export const Footer: React.FC<FooterProps> = ({ language }) => {
               href="https://www.tiktok.com/@a_y_tr"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-zinc-950 border border-zinc-800 text-[#9CA3AF] hover:text-[#FF2638] hover:border-[#FF2638] hover:shadow-[0_0_15px_rgba(255,38,56,0.3)] transition-all flex items-center justify-center"
+              className="w-10 h-10 rounded-full bg-zinc-950 border border-zinc-800 hover:border-[#FF2638] hover:shadow-[0_0_15px_rgba(255,38,56,0.3)] transition-all flex items-center justify-center p-2 overflow-hidden"
               title="TikTok"
               aria-label="TikTok Profile"
             >
-              <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.12V9.32a6.32 6.32 0 0 0-.86-.06A6.34 6.34 0 0 0 3.1 15.6a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.5a8.28 8.28 0 0 0 4.81 1.54V6.69h-1z" />
-              </svg>
+              <img src="/icons/tiktok.svg" alt="TikTok" className="w-full h-full object-contain rounded-full" />
             </a>
 
             {/* Scroll Top Button */}

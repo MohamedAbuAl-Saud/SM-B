@@ -21,7 +21,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-6 bg-black/85 backdrop-blur-md animate-fadeIn">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-6 bg-black/90 animate-fadeIn">
       {/* Backdrop click to dismiss */}
       <div className="absolute inset-0" onClick={onClose} />
 
@@ -90,7 +90,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
                   </p>
                 </div>
 
-                <div className="w-full pt-3 border-t border-[#232733] flex items-center justify-between text-xs font-mono-data text-[#9CA3AF]">
+                <div className="w-full pt-3 border-t border-zinc-800 flex items-center justify-between text-xs font-mono-data text-[#9CA3AF]">
                   <span>CODE: {cert.verificationId}</span>
                   <span>{cert.issueDate || 'VERIFIED RECORD'}</span>
                 </div>

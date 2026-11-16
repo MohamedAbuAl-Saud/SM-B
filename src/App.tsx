@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Language } from './types';
+import { warmPortfolioCache, getCookie, setFunctionalCookie } from './utils/assetCache';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
@@ -17,12 +18,23 @@ export default function App() {
     const params = new URLSearchParams(window.location.search);
     const urlLang = params.get('lang');
     if (urlLang === 'ar' || urlLang === 'en') return urlLang;
+    const cookieLang = getCookie('sm_lang');
+    if (cookieLang === 'ar' || cookieLang === 'en') return cookieLang;
     const saved = localStorage.getItem('sm_portfolio_lang');
     return (saved === 'ar' || saved === 'en') ? saved : 'en';
   });
 
   useEffect(() => {
-    localStorage.setItem('sm_portfolio_lang', language);
+    warmPortfolioCache();
+  }, []);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('sm_portfolio_lang', language);
+    } catch {
+      // Ignore storage restrictions
+    }
+    setFunctionalCookie('sm_lang', language, 365);
     document.documentElement.lang = language;
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
 

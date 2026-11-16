@@ -102,12 +102,12 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                         src={`/${cert.fileName}`}
                         alt={cert.courseTitle}
                         onError={() => handleImageError(cert.id)}
-                        className={`w-full h-full transition-transform duration-500 ${
+                        className={`w-full h-full transition-transform duration-300 ${
                           cert.isPortrait
                             ? 'object-contain group-hover:scale-105'
                             : 'object-cover object-center group-hover:scale-105'
                         }`}
-                        loading="lazy"
+                        decoding="async"
                       />
                     ) : (
                       /* Stylized certificate thumbnail preview */
@@ -132,13 +132,13 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                     )}
 
                     {/* Hover view overlay */}
-                    <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-xs font-bold text-white backdrop-blur-xs">
+                    <div className="absolute inset-0 bg-black/65 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-xs font-bold text-white">
                       <Eye className="w-4 h-4 text-[#FF2638]" />
                       <span>{t.viewOriginal}</span>
                     </div>
 
                     {/* Top right index badge */}
-                    <div className="absolute top-2.5 right-2.5 rtl:right-auto rtl:left-2.5 px-2 py-0.5 rounded bg-black/90 backdrop-blur-xs border border-zinc-800 text-[10px] font-mono-data text-white font-bold">
+                    <div className="absolute top-2.5 right-2.5 rtl:right-auto rtl:left-2.5 px-2 py-0.5 rounded bg-black/90 border border-zinc-800 text-[10px] font-mono-data text-white font-bold">
                       #{cert.id}
                     </div>
                   </div>
@@ -258,8 +258,8 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
             <img
               src="/roadmap_deepening_cyber_bg_1794430824138.jpg"
               alt="Cyber Roadmap & Continuous Deepening"
-              className="w-full h-full object-cover object-center opacity-40 group-hover:opacity-50 transition-opacity duration-700"
-              loading="lazy"
+              className="w-full h-full object-cover object-center opacity-40 group-hover:opacity-50 transition-opacity duration-300"
+              decoding="async"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/75 to-black/40" />
             <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-transparent to-black/85" />
@@ -281,7 +281,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
             </div>
           </div>
           <div className="relative z-10 shrink-0">
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black/80 backdrop-blur-md border border-[#FF2638]/60 text-xs font-mono-data text-[#FF2638] font-bold shadow-[0_0_15px_rgba(255,38,56,0.3)]">
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black/90 border border-[#FF2638]/60 text-xs font-mono-data text-[#FF2638] font-bold shadow-[0_0_15px_rgba(255,38,56,0.3)]">
               <span className="w-2 h-2 rounded-full bg-[#FF2638] animate-ping" />
               {language === 'en' ? 'IN PROGRESS · 2026 ROADMAP' : 'قيد التقدم والمتابعة المستمرة'}
             </span>

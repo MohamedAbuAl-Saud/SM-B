@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Language } from '../types';
-import { Terminal, Shield, ArrowDown, Send, ArrowUpRight } from 'lucide-react';
+import { Terminal, Shield, ArrowDown, ArrowUpRight } from 'lucide-react';
 
 interface HeroProps {
   language: Language;
@@ -43,14 +43,18 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
           onError={() => {
             if (!bgError) setBgError(true);
           }}
-          className="w-full h-full object-cover object-[78%_center] xl:object-[82%_center] filter brightness-85 contrast-105 scale-105 transform hover:scale-100 transition-transform duration-1000"
+          className="w-full h-full object-cover object-[78%_center] xl:object-[82%_center] filter brightness-85 contrast-105"
           fetchPriority="high"
+          decoding="async"
         />
         
         {/* Sleek pure-black atmospheric gradients for crystal-clear readability */}
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-black/30" />
         <div className="absolute inset-0 bg-gradient-to-r from-black via-black/90 via-45% to-transparent max-w-4xl rtl:bg-gradient-to-l" />
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#FF2638]/10 rounded-full blur-3xl pointer-events-none" />
+        <div
+          className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full pointer-events-none"
+          style={{ background: 'radial-gradient(circle, rgba(255,38,56,0.12) 0%, transparent 70%)' }}
+        />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
@@ -152,8 +156,8 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
               </a>
             </div>
 
-            {/* Direct Official Channels: Telegram, TikTok, GitHub, WhatsApp */}
-            <div className="flex flex-wrap items-center gap-4 pt-3">
+            {/* Direct Official Channels: GitHub, TryHackMe, Telegram, TikTok, WhatsApp */}
+            <div className="flex flex-wrap items-center gap-3 pt-3">
               <span className="text-xs font-mono-data text-[#9CA3AF]">
                 {language === 'en' ? 'CHANNELS:' : 'القنوات المباشرة:'}
               </span>
@@ -163,13 +167,26 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
                 href="https://github.com/mohamedabual-saud"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-black/80 border border-zinc-800 text-[#9CA3AF] hover:text-white hover:border-[#FF2638] hover:shadow-[0_0_15px_rgba(255,38,56,0.35)] transition-all flex items-center justify-center"
+                className="w-10 h-10 rounded-full bg-zinc-950 border border-zinc-800 hover:border-white hover:shadow-[0_0_15px_rgba(255,255,255,0.25)] transition-all flex items-center justify-center p-2 overflow-hidden"
                 title="GitHub: mohamedabual-saud"
                 aria-label="GitHub Profile"
               >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
-                </svg>
+                <img src="/icons/github.svg" alt="GitHub Logo" className="w-full h-full object-contain rounded-full" />
+              </a>
+
+              {/* TryHackMe */}
+              <a
+                href="https://tryhackme.com/p/Mohamed.Abu.AlSaud?utm_campaign=social_share&utm_medium=social&utm_content=profile&utm_source=copy&cardVersion=ac1eb3e5113b&share_date=2026-11-15&sharerId=66d6345933235c9be06c4746"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="h-10 px-3.5 rounded-full bg-zinc-950 border border-zinc-800 hover:border-[#FF2638] hover:shadow-[0_0_15px_rgba(255,38,56,0.35)] text-xs font-mono-data text-white flex items-center gap-2 transition-all"
+                title="TryHackMe: Mohamed.Abu.AlSaud"
+                aria-label="TryHackMe Profile"
+              >
+                <span className="w-6 h-6 rounded-full bg-black border border-[#FF2638]/40 flex items-center justify-center p-1 shrink-0 overflow-hidden">
+                  <img src="/icons/tryhackme.svg" alt="TryHackMe Logo" className="w-full h-full object-contain" />
+                </span>
+                <span className="font-bold text-[#FF2638]">TryHackMe</span>
               </a>
 
               {/* Telegram */}
@@ -177,11 +194,11 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
                 href="https://t.me/A_Y_TR"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-black/80 border border-zinc-800 text-[#9CA3AF] hover:text-[#229ED9] hover:border-[#229ED9] hover:shadow-[0_0_15px_rgba(34,158,217,0.35)] transition-all flex items-center justify-center"
+                className="w-10 h-10 rounded-full bg-zinc-950 border border-zinc-800 hover:border-[#229ED9] hover:shadow-[0_0_15px_rgba(34,158,217,0.35)] transition-all flex items-center justify-center p-2 overflow-hidden"
                 title="Telegram: @A_Y_TR"
                 aria-label="Telegram Channel"
               >
-                <Send className="w-4 h-4" />
+                <img src="/icons/telegram.svg" alt="Telegram Logo" className="w-full h-full object-contain rounded-full" />
               </a>
 
               {/* TikTok */}
@@ -189,21 +206,21 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
                 href="https://www.tiktok.com/@a_y_tr"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-black/80 border border-zinc-800 text-[#9CA3AF] hover:text-[#FF2638] hover:border-[#FF2638] hover:shadow-[0_0_15px_rgba(255,38,56,0.35)] transition-all flex items-center justify-center"
+                className="w-10 h-10 rounded-full bg-zinc-950 border border-zinc-800 hover:border-[#FF2638] hover:shadow-[0_0_15px_rgba(255,38,56,0.35)] transition-all flex items-center justify-center p-2 overflow-hidden"
                 title="TikTok: @a_y_tr"
                 aria-label="TikTok Profile"
               >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.12V9.32a6.32 6.32 0 0 0-.86-.06A6.34 6.34 0 0 0 3.1 15.6a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.5a8.28 8.28 0 0 0 4.81 1.54V6.69h-1z" />
-                </svg>
+                <img src="/icons/tiktok.svg" alt="TikTok Logo" className="w-full h-full object-contain rounded-full" />
               </a>
 
-              {/* WhatsApp exact identifier */}
+              {/* WhatsApp exact identifier with real circular logo */}
               <div
-                className="h-10 px-4 rounded-full bg-black/80 border border-zinc-800 hover:border-emerald-500/50 hover:shadow-[0_0_15px_rgba(16,185,129,0.25)] text-xs font-mono-data text-[#9CA3AF] flex items-center gap-2 transition-all"
+                className="h-10 px-3.5 rounded-full bg-zinc-950 border border-zinc-800 hover:border-emerald-500/60 hover:shadow-[0_0_15px_rgba(16,185,129,0.25)] text-xs font-mono-data text-[#9CA3AF] flex items-center gap-2 transition-all"
                 title="WhatsApp: @A_Y_TRMS"
               >
-                <span className="text-emerald-400 font-semibold">WA:</span>
+                <span className="w-6 h-6 rounded-full bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center p-1 shrink-0 overflow-hidden">
+                  <img src="/icons/whatsapp.svg" alt="WhatsApp Logo" className="w-full h-full object-contain" />
+                </span>
                 <span className="text-white">@A_Y_TRMS</span>
               </div>
             </div>

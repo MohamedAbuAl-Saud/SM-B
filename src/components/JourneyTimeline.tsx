@@ -95,7 +95,10 @@ export const JourneyTimeline: React.FC<JourneyTimelineProps> = ({ language }) =>
           const active = timelineMilestones[selectedMilestone];
           return (
             <div className="p-6 sm:p-10 rounded-2xl cyber-glass-box relative overflow-hidden">
-              <div className="absolute -top-24 -right-24 w-72 h-72 bg-[#FF2638]/10 rounded-full blur-3xl pointer-events-none" />
+              <div
+                className="absolute -top-24 -right-24 w-72 h-72 rounded-full pointer-events-none"
+                style={{ background: 'radial-gradient(circle, rgba(255,38,56,0.12) 0%, transparent 70%)' }}
+              />
 
               <div className="relative z-10 flex flex-col space-y-5">
                 <div className="flex items-center gap-3">

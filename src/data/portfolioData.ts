@@ -157,6 +157,26 @@ export const certificatesData: CertificateItem[] = [
     issueDate: 'November 13, 2026',
     issueDateAr: '13 نوفمبر 2026',
     category: 'fundamentals'
+  },
+  {
+    id: 9,
+    fileName: '9.jpg',
+    institution: 'Cisco Networking Academy & OpenEDG Python Institute',
+    institutionAr: 'أكاديمية سيسكو للشبكات بالتعاون مع OpenEDG Python Institute',
+    institutionAbout: 'Global Cisco Networking Academy in partnership with OpenEDG Python Certification Authority',
+    institutionAboutAr: 'شراكة عالمية بين شركة سيسكو الرائدة ومؤسسة OpenEDG Python Institute الدولية لاعتماد برمجة بايثون',
+    courseTitle: 'Python Essentials 1',
+    courseTitleAr: 'أساسيات برمجة بايثون 1 (Python Essentials 1)',
+    description: 'Certified completion credential from Cisco Networking Academy & OpenEDG Python Institute covering Python 3 programming fundamentals, code design and debugging, algorithmic thinking, and Standard Library problem solving.',
+    descriptionAr: 'شهادة إتمام معتمدة من Cisco Networking Academy بالتعاون مع OpenEDG Python Institute، تغطي أساسيات البرمجة باستخدام Python 3، وتصميم وكتابة وتصحيح الأكواد، والتفكير الخوارزمي، والتعامل مع المكتبات القياسية وحل المشكلات البرمجية.',
+    careerValue: 'Validates practical Python 3 scripting, automation workflows, and algorithmic problem-solving readiness aligned with PCEP standards.',
+    careerValueAr: 'تثبت القدرة على تصميم وكتابة سكربتات Python 3 وحل المشكلات البرمجية وفق معايير PCEP الدولية.',
+    verificationPlatform: 'Credly',
+    verificationId: '4a4ef55b-4cbb-478c-96a2-90270b5b0248',
+    verificationUrl: 'https://www.credly.com/badges/4a4ef55b-4cbb-478c-96a2-90270b5b0248',
+    issueDate: 'November 16, 2026',
+    issueDateAr: '16 نوفمبر 2026',
+    category: 'fundamentals'
   }
 ];
 

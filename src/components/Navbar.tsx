@@ -14,28 +14,42 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onToggleLanguage }) =>
   const [activeTab, setActiveTab] = useState('#home');
 
   useEffect(() => {
+    let ticking = false;
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-
-      // ScrollSpy to update active section automatically
-      const sections = ['home', 'about', 'journey', 'skills', 'certifications', 'knowledge', 'contact'];
-      const scrollPosition = window.scrollY + 200;
-
-      for (const section of sections) {
-        const el = document.getElementById(section);
-        if (el) {
-          const top = el.offsetTop;
-          const height = el.offsetHeight;
-          if (scrollPosition >= top && scrollPosition < top + height) {
-            setActiveTab(`#${section}`);
-            break;
-          }
-        }
-      }
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(() => {
+        const nextScrolled = window.scrollY > 20;
+        setIsScrolled((prev) => (prev === nextScrolled ? prev : nextScrolled));
+        ticking = false;
+      });
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    handleScroll();
+
+    const sections = ['home', 'about', 'journey', 'skills', 'certifications', 'knowledge', 'contact'];
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            setActiveTab(`#${entry.target.id}`);
+            break;
+          }
+        }
+      },
+      { rootMargin: '-35% 0px -55% 0px', threshold: 0 }
+    );
+
+    sections.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      observer.disconnect();
+    };
   }, []);
 
   // Removed 'Projects' page completely as requested
@@ -59,10 +73,10 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onToggleLanguage }) =>
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-colors duration-200 ${
         isScrolled
-          ? 'bg-black/95 backdrop-blur-md border-b border-zinc-900 py-2 shadow-[0_4px_30px_rgba(0,0,0,0.9)]'
-          : 'bg-black/70 backdrop-blur-sm border-b border-white/[0.04] py-2.5'
+          ? 'bg-black/95 border-b border-zinc-900 py-2 shadow-lg'
+          : 'bg-black/80 border-b border-white/[0.04] py-2.5'
       }`}
     >
       <div className="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8">
