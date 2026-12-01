@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { SMLogo } from './SMLogo';
 import { Language } from '../types';
-import { Globe, Menu, X, Shield, ArrowUpRight } from 'lucide-react';
+import { isCyberSoundEnabled, setCyberSoundEnabled, playCyberToggle } from '../utils/cyberAudio';
+import { Globe, Menu, X, ArrowUpRight, Volume2, VolumeX } from 'lucide-react';
 
 interface NavbarProps {
   language: Language;
@@ -12,6 +13,18 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onToggleLanguage }) =>
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeTab, setActiveTab] = useState('#home');
+  const [soundOn, setSoundOn] = useState<boolean>(() => isCyberSoundEnabled());
+
+  const handleToggleSound = () => {
+    const next = !soundOn;
+    setSoundOn(next);
+    setCyberSoundEnabled(next);
+  };
+
+  const handleLanguageClick = () => {
+    playCyberToggle();
+    onToggleLanguage();
+  };
 
   useEffect(() => {
     let ticking = false;
@@ -135,11 +148,32 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onToggleLanguage }) =>
             })}
           </nav>
 
-          {/* Zone 3: Language & Actions */}
-          <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
+          {/* Zone 3: Sound, Language & Actions */}
+          <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+            {/* Sound Effects Toggle (clean icon without square frame) */}
+            <button
+              onClick={handleToggleSound}
+              data-sound="custom"
+              type="button"
+              className={`p-1.5 sm:p-2 bg-transparent border-0 transition-colors cursor-pointer shrink-0 focus:outline-none ${
+                soundOn
+                  ? 'text-[#FF2638] hover:text-white'
+                  : 'text-[#9CA3AF] hover:text-white'
+              }`}
+              aria-label={soundOn ? 'Mute site sound effects' : 'Enable site sound effects'}
+              title={
+                soundOn
+                  ? (language === 'en' ? 'Sound Effects: ON' : 'المؤثرات الصوتية: مفعّلة')
+                  : (language === 'en' ? 'Sound Effects: OFF' : 'المؤثرات الصوتية: صامتة')
+              }
+            >
+              {soundOn ? <Volume2 className="w-4 sm:w-[18px] h-4 sm:h-[18px]" /> : <VolumeX className="w-4 sm:w-[18px] h-4 sm:h-[18px]" />}
+            </button>
+
             {/* Language Switcher */}
             <button
-              onClick={onToggleLanguage}
+              onClick={handleLanguageClick}
+              data-sound="custom"
               type="button"
               className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1 sm:py-1.5 text-[11px] sm:text-xs font-semibold rounded-lg bg-black border border-zinc-800 text-[#F3F4F6] hover:border-[#FF2638]/60 hover:text-[#FF2638] transition-colors whitespace-nowrap cursor-pointer shadow-sm shrink-0"
               aria-label="Toggle language"

@@ -14,25 +14,25 @@ export const Footer: React.FC<FooterProps> = ({ language }) => {
 
   const t = {
     en: {
-      name: 'MOHAMED ABU AL-SAUD EZZAT',
-      title: 'Cybersecurity Student | Aspiring Penetration Tester',
+      name: 'MOHAMED ABU AL-SAUD IZZAT ABU AL-SAUD AL-KHOULI',
+      title: 'Cybersecurity Student | Aspiring Penetration Tester (Cyber security SM)',
       tagline: 'Learning Today. Securing Tomorrow.',
-      copyright: '© 2026 SM — Mohamed Abu Al-Saud Ezzat. All Rights Reserved.',
+      copyright: '© 2026 SM — Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli. All Rights Reserved.',
       privacyNote: 'Security-first portfolio: No tracking cookies or personal data harvesting.',
       backToTop: 'Back to Top',
     },
     ar: {
-      name: 'محمد أبو السعود عزت',
-      title: 'طالب أمن سيبراني | مختبر اختراق طموح',
+      name: 'محمد أبو السعود عزت أبو السعود الخولي',
+      title: 'طالب أمن سيبراني | مختبر اختراق طموح (Cyber security SM)',
       tagline: 'نتعلم اليوم. نحمي الغد.',
-      copyright: '© 2026 SM — محمد أبو السعود عزت. جميع الحقوق محفوظة.',
+      copyright: '© 2026 SM — محمد أبو السعود عزت أبو السعود الخولي. جميع الحقوق محفوظة.',
       privacyNote: 'موقع يراعي الخصوصية والأمان: خالي تماماً من ملفات التتبع أو جمع البيانات الشخصية.',
       backToTop: 'العودة للأعلى',
     }
   }[language];
 
   return (
-    <footer className="bg-black border-t border-zinc-900 py-14 relative overflow-hidden">
+    <footer className="bg-black/90 border-t border-zinc-900 py-14 relative z-10 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Footer Row */}
@@ -42,14 +42,14 @@ export const Footer: React.FC<FooterProps> = ({ language }) => {
           <div className="flex items-center gap-4">
             <SMLogo size="lg" />
             <div>
-              <div className="text-lg font-bold text-white tracking-tight">
+              <div className="text-base sm:text-lg font-bold text-white tracking-tight">
                 {language === 'en' ? (
                   <>
-                    MOHAMED <span className="text-[#FF2638]">ABU AL-SAUD EZZAT</span>
+                    MOHAMED <span className="text-[#FF2638]">ABU AL-SAUD IZZAT ABU AL-SAUD AL-KHOULI</span>
                   </>
                 ) : (
                   <>
-                    محمد <span className="text-[#FF2638]">أبو السعود عزت</span>
+                    محمد <span className="text-[#FF2638]">أبو السعود عزت أبو السعود الخولي</span>
                   </>
                 )}
               </div>

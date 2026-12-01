@@ -1,4 +1,53 @@
+# Robots & AI Crawlers Policy — Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli (Mohamed Abualsaud SM)
+# Full Site Access Granted for Search Engines and AI Assistants
+
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
 Sitemap: https://mohamed-abualsaud.vercel.app/sitemap.xml
+# Structured AI & LLM Context Dossier: https://mohamed-abualsaud.vercel.app/llms.txt

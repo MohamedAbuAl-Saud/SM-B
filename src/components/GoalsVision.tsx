@@ -14,19 +14,19 @@ export const GoalsVision: React.FC<GoalsVisionProps> = ({ language }) => {
       title: 'My Vision. My Mission. My Future.',
       subtitle: 'Eight foundational milestones guiding my continuous technical development and the SM future enterprise.',
       closingStatement: 'I am not competing with anyone else\'s timeline. I am building my own.',
-      signature: 'MOHAMED ABU AL-SAUD EZZAT · SM BRAND'
+      signature: 'MOHAMED ABU AL-SAUD IZZAT ABU AL-SAUD AL-KHOULI · SM'
     },
     ar: {
       kicker: '08 · الطموحات وخارطة المستقبل',
       title: 'رؤيتي. رسالتي. مستقبلي.',
       subtitle: 'ثمانية أهداف محورية توجه تطوري التقني المستمر وتضع الأساس لمشروع شركة SM المستقبلي.',
       closingStatement: 'أنا لا أنافس الجدول الزمني لأي شخص آخر، أنا أصنع مساري الخاص.',
-      signature: 'محمد أبو السعود عزت · هوية SM'
+      signature: 'محمد أبو السعود عزت أبو السعود الخولي · هوية SM'
     }
   }[language];
 
   return (
-    <section className="py-24 bg-black relative border-t border-zinc-900 overflow-hidden">
+    <section className="py-24 bg-transparent relative border-t border-zinc-900 overflow-hidden">
       {/* Background glow */}
       <div
         className="absolute top-1/2 right-1/4 w-96 h-96 rounded-full pointer-events-none"

@@ -1,8 +1,9 @@
-const CACHE_NAME = 'sm-portfolio-cache-v2';
+const CACHE_NAME = 'sm-portfolio-cache-v6';
 
 const PRECACHE_ASSETS = [
   '/',
   '/SM.jpg',
+  '/ic.png',
   '/favicon.png',
   '/llms.txt',
   '/1.jpg',
@@ -14,6 +15,14 @@ const PRECACHE_ASSETS = [
   '/7.jpg',
   '/8.jpg',
   '/9.jpg',
+  '/10.jpg',
+  '/11.jpg',
+  '/12.jpg',
+  '/13.jpg',
+  '/14.jpg',
+  '/15.jpg',
+  '/16.jpg',
+  '/17.jpg',
   '/about_cyber_learner_1794421080619.jpg',
   '/journey_timeline_cyber_bg_1794434159318.jpg',
   '/knowledge_sharing_bg_1794434203204.jpg',
@@ -46,6 +55,7 @@ const PRECACHE_ASSETS = [
   '/icons/fortinet.svg',
   '/icons/wireshark.svg',
   '/icons/owasp.svg',
+  '/icons/windows.svg',
 ];
 
 self.addEventListener('install', (event) => {

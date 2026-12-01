@@ -12,7 +12,7 @@ export const About: React.FC<AboutProps> = ({ language }) => {
       kicker: '01 · ABOUT THE RESEARCHER & LEADERSHIP',
       title: 'Curiosity, Discipline, and Purpose',
       quote: 'Knowledge is not power until it is applied, shared, and tested in real scenarios.',
-      p1: 'My name is Mohamed Abu Al-Saud Ezzat. I am a 16-year-old cybersecurity researcher and student from Egypt, operating under official handle @A_Y_TR. My journey into cybersecurity began five years ago, driven by curiosity, determination, and a relentless focus on mastering digital systems.',
+      p1: 'My full name is Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli (also known online as Mohamed Abualsaud, Mohamed Abualsaud SM, Mohamed SM, and Cyber security SM). I am a 16-year-old cybersecurity researcher and student from Egypt, operating under official handle @A_Y_TR. My journey into cybersecurity began five years ago, driven by curiosity, determination, and a relentless focus on mastering digital systems.',
       p2: 'I have continuously explored cybersecurity, programming, networking, Linux environments, web technologies, and penetration-testing methodologies.',
       p3: 'My primary direction is Red Team cybersecurity and authorized penetration testing, while I also study Blue Team concepts to understand defensive security and how organizations detect and respond to threats.',
       p4: 'Beyond solo research, I assembled and led international cybersecurity teams, bringing together members from across the globe (East and West), including specialists with higher technical experience. Together, we conducted security research, tested penetration concepts, and exchanged advanced knowledge.',
@@ -41,7 +41,7 @@ export const About: React.FC<AboutProps> = ({ language }) => {
       kicker: '01 · عن الباحث الأمني والمسيرة القيادية',
       title: 'الشغف، الانضباط، والغاية القيادية',
       quote: 'المعرفة ليست قوة إلا عندما تُطبّق وتُشارك وتُختبر في بيئات حقيقية.',
-      p1: 'اسمي محمد أبو السعود عزت، عمري 16 عاماً، باحث وطالب في مجالات الأمن السيبراني من مصر، وتحت المعرّف الرسمي A_Y_TR@. بدأت رحلتي في الأمن السيبراني منذ خمس سنوات، مدفوعاً بالفضول والإصرار وفهم كيفية عمل الأنظمة وحمايتها.',
+      p1: 'اسمي الكامل محمد أبو السعود عزت أبو السعود الخولي (Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli — والمعروف رقمياً بـ Mohamed Abualsaud SM وMohamed SM وCyber security SM)، عمري 16 عاماً، باحث وطالب في مجالات الأمن السيبراني من مصر، وتحت المعرّف الرسمي A_Y_TR@. بدأت رحلتي في الأمن السيبراني منذ خمس سنوات، مدفوعاً بالفضول والإصرار وفهم كيفية عمل الأنظمة وحمايتها.',
       p2: 'واصلت استكشاف الأمن السيبراني، والبرمجة، والشبكات، وبيئات لينكس، وتقنيات الويب، ومنهجيات اختبار الاختراق العملي بشكل مستمر.',
       p3: 'مساري الأساسي هو الفريق الأحمر (Red Team) واختبار الاختراق المصرح به، وفي الوقت نفسه أدرس مفاهيم الفريق الأزرق (Blue Team) لفهم الجوانب الدفاعية وكيف تكتشف المؤسسات التهديدات وتتصدى لها.',
       p4: 'إلى جانب الأبحاث الفردية، قمت بجمع وبناء تيم أمني يضم أعضاء من مختلف أنحاء العالم من الشرق والغرب، حتى ممن امتلكوا خبرة تقنية أعلى مني؛ حيث كنا نساعد بعضنا ونستفيد ونختبر المهارات والأدوات سوياً تحت قيادتي.',
@@ -69,7 +69,7 @@ export const About: React.FC<AboutProps> = ({ language }) => {
   }[language];
 
   return (
-    <section id="about" className="py-24 bg-black relative border-t border-zinc-900 overflow-hidden">
+    <section id="about" className="py-24 bg-transparent relative border-t border-zinc-900 overflow-hidden">
       <div
         className="absolute top-1/2 left-0 w-80 h-80 rounded-full pointer-events-none"
         style={{ background: 'radial-gradient(circle, rgba(255,38,56,0.06) 0%, transparent 70%)' }}
@@ -146,8 +146,8 @@ export const About: React.FC<AboutProps> = ({ language }) => {
               <p className="text-lg sm:text-xl font-medium text-white italic leading-snug">
                 "{t.quote}"
               </p>
-              <div className="mt-3 text-xs font-mono-data text-[#FF2638] font-semibold flex items-center justify-between">
-                <span>— MOHAMED ABU AL-SAUD EZZAT</span>
+              <div className="mt-3 text-xs font-mono-data text-[#FF2638] font-semibold flex items-center justify-between gap-2 flex-wrap">
+                <span>— MOHAMED ABU AL-SAUD IZZAT ABU AL-SAUD AL-KHOULI</span>
                 <span className="text-[#9CA3AF]">@A_Y_TR</span>
               </div>
             </div>

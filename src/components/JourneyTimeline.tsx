@@ -28,10 +28,10 @@ export const JourneyTimeline: React.FC<JourneyTimelineProps> = ({ language }) =>
   }[language];
 
   return (
-    <section id="journey" className="py-24 bg-black relative border-t border-zinc-900 overflow-hidden">
+    <section id="journey" className="py-24 bg-transparent relative border-t border-zinc-900 overflow-hidden">
       {/* AI Background image overlay */}
-      <div className="absolute inset-0 pointer-events-none z-0 opacity-20 bg-cover bg-center" style={{ backgroundImage: "url('/journey_timeline_cyber_bg_1794434159318.jpg')" }}>
-        <div className="absolute inset-0 bg-gradient-to-b from-black via-black/80 to-black" />
+      <div className="absolute inset-0 pointer-events-none z-0 opacity-15 bg-cover bg-center" style={{ backgroundImage: "url('/journey_timeline_cyber_bg_1794434159318.jpg')" }}>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/45 to-black/75" />
       </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         

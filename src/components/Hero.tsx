@@ -12,9 +12,10 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
 
   const t = {
     en: {
-      kicker: 'CYBERSECURITY RESEARCHER · RED TEAM',
-      title: 'Cybersecurity Student | Aspiring Penetration Tester',
-      bio: 'Cybersecurity learner with five years of continuous self-driven learning, practical exploration, and technical development. Focused primarily on Red Team operations, ethical hacking, and penetration testing, while developing knowledge of Blue Team security and defensive practices.',
+      kicker: 'CYBERSECURITY RESEARCHER · RED TEAM · CYBER SECURITY SM',
+      fullName: 'Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli',
+      title: 'Cybersecurity Student | Aspiring Penetration Tester (Mohamed Abualsaud SM)',
+      bio: 'I am Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli (Mohamed Abualsaud SM) — a cybersecurity researcher with five years of continuous self-driven learning, practical exploration, and technical development. Focused primarily on Red Team operations, ethical hacking, and penetration testing, while developing knowledge of Blue Team security and defensive practices.',
       educationNote: 'Learning through educational resources and training materials associated with Google, Egypt\'s Ministry of Communications and Information Technology, IBM, and Cisco Networking Academy.',
       metaInfo: ['16 Years Old', 'Egypt', 'General Secondary / Baccalaureate', '5 Years Continuous Learning', 'Red Team & PenTesting Focus'],
       ctaCerts: 'View Official Certifications',
@@ -22,9 +23,10 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
       scrollPrompt: 'Scroll down to explore',
     },
     ar: {
-      kicker: 'باحث أمني · ممارس لعمليات الفريق الأحمر',
-      title: 'طالب أمن سيبراني | مختبر اختراق طموح',
-      bio: 'متعلم في مجال الأمن السيبراني مع خمس سنوات من التعلم الذاتي المستمر، والاستكشاف العملي، والتطوير التقني. يركز بشكل أساسي على عمليات الفريق الأحمر (Red Team)، والقرصنة الأخلاقية، واختبار الاختراق، مع بناء معرفة متينة بممارسات الفريق الأزرق والأمن الدفاعي.',
+      kicker: 'باحث أمني · عمليات الفريق الأحمر · CYBER SECURITY SM',
+      fullName: 'محمد أبو السعود عزت أبو السعود الخولي',
+      title: 'طالب أمن سيبراني | مختبر اختراق طموح (Mohamed Abualsaud SM)',
+      bio: 'أنا محمد أبو السعود عزت أبو السعود الخولي (Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli / محمد أبو السعود SM) — متعلم وباحث في مجال الأمن السيبراني مع خمس سنوات من التعلم الذاتي المستمر، والاستكشاف العملي، والتطوير التقني. أركز بشكل أساسي على عمليات الفريق الأحمر (Red Team)، والقرصنة الأخلاقية، واختبار الاختراق، مع بناء معرفة متينة بممارسات الفريق الأزرق والأمن الدفاعي.',
       educationNote: 'يتعلم من خلال موارد ومواد تعليمية وتدريبية مرتبطة بشركة جوجل، ووزارة الاتصالات وتكنولوجيا المعلومات المصرية، وآي بي إم، وأكاديمية سيسكو للشبكات.',
       metaInfo: ['١٦ عاماً', 'مصر', 'الثانوية العامة / البكالوريا المصرية', '٥ سنوات من التعلم المستمر', 'تركيز على الفريق الأحمر'],
       ctaCerts: 'عرض الشهادات الرسمية',
@@ -39,7 +41,7 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
       <div className="absolute inset-0 z-0">
         <img
           src={heroBgSrc}
-          alt="Mohamed Abu Al-Saud Ezzat - SM Cybersecurity"
+          alt="Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli - Mohamed Abualsaud SM Cybersecurity"
           onError={() => {
             if (!bgError) setBgError(true);
           }}
@@ -82,6 +84,9 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
                   </>
                 )}
               </h1>
+              <p className="mt-2 text-xs sm:text-sm font-mono-data text-white/80 tracking-wide">
+                {t.fullName}
+              </p>
               <div className="mt-2.5 flex flex-wrap items-center gap-2">
                 <span className="px-3.5 py-1 rounded-full bg-[#FF2638]/15 border border-[#FF2638]/40 text-xs font-mono-data font-bold text-[#FF2638] shadow-[0_0_12px_rgba(255,38,56,0.25)]">
                   @A_Y_TR
@@ -253,7 +258,7 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
               <React.Fragment key={i}>
                 <span className="text-white font-bold flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-[#FF2638] shadow-[0_0_8px_#FF2638]" />
-                  {language === 'en' ? 'MOHAMED ABU AL-SAUD EZZAT' : 'محمد أبو السعود عزت'}
+                  {language === 'en' ? 'MOHAMED ABU AL-SAUD IZZAT ABU AL-SAUD AL-KHOULI' : 'محمد أبو السعود عزت أبو السعود الخولي'}
                 </span>
                 <span className="text-[#FF2638]">·</span>
                 <span className="text-[#FF2638] font-bold">{language === 'en' ? 'OFFICIAL HANDLE: @A_Y_TR' : 'المعرف الرسمي: A_Y_TR@'}</span>

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Language } from '../types';
+import { playCyberSuccess } from '../utils/cyberAudio';
 import { ExternalLink, Copy, Check } from 'lucide-react';
 
 interface ContactProps {
@@ -11,6 +12,7 @@ export const Contact: React.FC<ContactProps> = ({ language }) => {
 
   const copyWhatsApp = () => {
     navigator.clipboard.writeText('@A_Y_TRMS');
+    playCyberSuccess();
     setCopiedWA(true);
     setTimeout(() => setCopiedWA(false), 2000);
   };
@@ -83,10 +85,10 @@ export const Contact: React.FC<ContactProps> = ({ language }) => {
   }[language];
 
   return (
-    <section id="contact" className="py-24 bg-black relative border-t border-zinc-900 overflow-hidden">
+    <section id="contact" className="py-24 bg-transparent relative border-t border-zinc-900 overflow-hidden">
       {/* AI Background image overlay */}
-      <div className="absolute inset-0 pointer-events-none z-0 opacity-25 bg-cover bg-center" style={{ backgroundImage: "url('/contact_cyber_bg_1794434214362.jpg')" }}>
-        <div className="absolute inset-0 bg-gradient-to-b from-black via-black/85 to-black" />
+      <div className="absolute inset-0 pointer-events-none z-0 opacity-18 bg-cover bg-center" style={{ backgroundImage: "url('/contact_cyber_bg_1794434214362.jpg')" }}>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/50 to-black/75" />
       </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
@@ -246,6 +248,7 @@ export const Contact: React.FC<ContactProps> = ({ language }) => {
             <div className="mt-6 pt-4 border-t border-zinc-900">
               <button
                 onClick={copyWhatsApp}
+                data-sound="custom"
                 type="button"
                 className="w-full py-2.5 px-3 rounded-full bg-black hover:bg-emerald-600 hover:text-white border border-zinc-800 text-xs font-bold text-white transition-all flex items-center justify-center gap-1.5 cursor-pointer shadow-md"
               >

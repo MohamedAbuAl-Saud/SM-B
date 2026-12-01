@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { CertificateItem, Language } from '../types';
+import { playCyberSuccess, playCyberModalClose } from '../utils/cyberAudio';
 import { X, ExternalLink, Copy, Check, Shield, Award, Calendar, Hash } from 'lucide-react';
 
 interface CertificateModalProps {
@@ -16,14 +17,20 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
 
   const handleCopy = () => {
     navigator.clipboard.writeText(cert.verificationId);
+    playCyberSuccess();
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
+  };
+
+  const handleClose = () => {
+    playCyberModalClose();
+    onClose();
   };
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-6 bg-black/90 animate-fadeIn">
       {/* Backdrop click to dismiss */}
-      <div className="absolute inset-0" onClick={onClose} />
+      <div className="absolute inset-0" onClick={handleClose} />
 
       <div className="relative z-10 w-full max-w-4xl max-h-[92dvh] flex flex-col bg-zinc-950 border border-zinc-900 rounded-2xl overflow-hidden shadow-2xl">
         
@@ -44,7 +51,8 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
           </div>
 
           <button
-            onClick={onClose}
+            onClick={handleClose}
+            data-sound="custom"
             type="button"
             className="p-2 text-white bg-zinc-900 hover:bg-[#FF2638] border border-zinc-800 hover:border-[#FF2638] rounded-lg transition-colors cursor-pointer shrink-0"
             aria-label="Close modal"
@@ -154,6 +162,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
                   <span>{cert.verificationId}</span>
                   <button
                     onClick={handleCopy}
+                    data-sound="custom"
                     className="p-1.5 rounded hover:bg-zinc-800 text-[#FF2638] transition-colors shrink-0 cursor-pointer"
                     title="Copy code"
                   >
@@ -165,6 +174,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
               <div className="flex flex-wrap items-center gap-3">
                 <button
                   onClick={handleCopy}
+                  data-sound="custom"
                   className="px-4 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-xs font-semibold text-white border border-zinc-800 flex items-center gap-2 cursor-pointer transition-colors"
                 >
                   {copied ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5 text-[#FF2638]" />}

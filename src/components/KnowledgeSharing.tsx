@@ -26,10 +26,10 @@ export const KnowledgeSharing: React.FC<KnowledgeSharingProps> = ({ language }) 
   }[language];
 
   return (
-    <section id="knowledge" className="py-24 bg-black relative border-t border-zinc-900 overflow-hidden">
+    <section id="knowledge" className="py-24 bg-transparent relative border-t border-zinc-900 overflow-hidden">
       {/* AI Background image overlay */}
-      <div className="absolute inset-0 pointer-events-none z-0 opacity-25 bg-cover bg-center" style={{ backgroundImage: "url('/knowledge_sharing_bg_1794434203204.jpg')" }}>
-        <div className="absolute inset-0 bg-gradient-to-b from-black via-black/85 to-black" />
+      <div className="absolute inset-0 pointer-events-none z-0 opacity-18 bg-cover bg-center" style={{ backgroundImage: "url('/knowledge_sharing_bg_1794434203204.jpg')" }}>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/50 to-black/75" />
       </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         

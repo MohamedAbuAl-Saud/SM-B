@@ -1,9 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { Language } from './types';
 import { warmPortfolioCache, getCookie, setFunctionalCookie } from './utils/assetCache';
+import { initGlobalCyberSounds } from './utils/cyberAudio';
+import { Cyber3DBackground } from './components/Cyber3DBackground';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
+import { SMIdentity } from './components/SMIdentity';
 import { JourneyTimeline } from './components/JourneyTimeline';
 import { SkillsDashboard } from './components/SkillsDashboard';
 import { Certifications } from './components/Certifications';
@@ -26,6 +29,7 @@ export default function App() {
 
   useEffect(() => {
     warmPortfolioCache();
+    return initGlobalCyberSounds();
   }, []);
 
   useEffect(() => {
@@ -39,9 +43,9 @@ export default function App() {
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
 
     if (language === 'ar') {
-      document.title = 'محمد أبو السعود عزت | معرض الأمن السيبراني واختبار الاختراق (SM)';
+      document.title = 'محمد أبو السعود عزت أبو السعود الخولي | Mohamed Abualsaud SM - الأمن السيبراني';
     } else {
-      document.title = 'Mohamed Abu Al-Saud Ezzat | Cybersecurity & Penetration Testing Portfolio (SM)';
+      document.title = 'Mohamed Abualsaud SM | Cyber Security & Pentesting Portfolio';
     }
   }, [language]);
 
@@ -51,18 +55,24 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-black text-[#F3F4F6] relative selection:bg-[#FF2638] selection:text-white">
+      {/* Lightweight 3D Geometric Cyber Architecture Canvas */}
+      <Cyber3DBackground />
+
       {/* Top Navigation */}
       <Navbar language={language} onToggleLanguage={toggleLanguage} />
 
       {/* Main Content Sections */}
-      <main>
+      <main className="relative z-10">
         {/* 1. Hero / Main Identity */}
         <Hero language={language} />
 
         {/* 2. About Me / Personal Biography */}
         <About language={language} />
 
-        {/* 3. My Journey / 4-Year Progression Timeline */}
+        {/* SM Emblem Meaning & Origin */}
+        <SMIdentity language={language} />
+
+        {/* 3. My Journey / 5-Year Progression Timeline */}
         <JourneyTimeline language={language} />
 
         {/* 4. Skills Dashboard / Technical Matrix */}

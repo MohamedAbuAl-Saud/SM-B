@@ -69,13 +69,22 @@ export const SkillsDashboard: React.FC<SkillsDashboardProps> = ({ language }) =>
     if (key === 'c') return { src: '/icons/c.svg', label: 'C' };
     if (key === 'c++') return { src: '/icons/cpp.svg', label: 'C++' };
 
+    if (key.includes('windows')) {
+      return { src: '/icons/windows.svg', label: 'Windows' };
+    }
+    if (key.includes('prompt engineering') || key.includes('modern ai') || key.includes('ai-assisted') || key.includes('technical english') || key.includes('endpoint security')) {
+      return { src: '/icons/cisco.svg', label: 'Cisco NetAcad' };
+    }
+    if (key.includes('pre security') || key.includes('tryhackme')) {
+      return { src: '/icons/tryhackme.svg', label: 'TryHackMe' };
+    }
     if (key.includes('linux') || key.includes('iptables')) {
       return { src: '/icons/linux.svg', label: 'Linux' };
     }
     if (key.includes('azure') || key.includes('cloud')) {
       return { src: '/icons/azure.svg', label: 'Cloud / Azure' };
     }
-    if (key.includes('fortinet') || key.includes('firewall') || key.includes('symantec')) {
+    if (key.includes('fortinet') || key.includes('firewall') || key.includes('symantec') || key.includes('malware mitigation')) {
       return { src: '/icons/fortinet.svg', label: 'Fortinet' };
     }
     if (key.includes('web') || key.includes('application security')) {
@@ -157,7 +166,7 @@ export const SkillsDashboard: React.FC<SkillsDashboardProps> = ({ language }) =>
   });
 
   return (
-    <section id="skills" className="py-24 bg-black relative border-t border-zinc-900">
+    <section id="skills" className="py-24 bg-transparent relative border-t border-zinc-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}

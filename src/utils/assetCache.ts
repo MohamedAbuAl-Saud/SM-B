@@ -1,8 +1,9 @@
 const CACHE_COOKIE_NAME = 'sm_cache_ready';
-const CACHE_STORAGE_FLAG = 'sm_assets_cached_v2';
+const CACHE_STORAGE_FLAG = 'sm_assets_cached_v5';
 
 export const PORTFOLIO_ASSETS: string[] = [
   '/SM.jpg',
+  '/ic.png',
   '/favicon.png',
   '/icons/github.svg',
   '/icons/tryhackme.svg',
@@ -25,6 +26,7 @@ export const PORTFOLIO_ASSETS: string[] = [
   '/icons/fortinet.svg',
   '/icons/wireshark.svg',
   '/icons/owasp.svg',
+  '/icons/windows.svg',
   '/1.jpg',
   '/2.jpg',
   '/3.jpg',
@@ -34,6 +36,14 @@ export const PORTFOLIO_ASSETS: string[] = [
   '/7.jpg',
   '/8.jpg',
   '/9.jpg',
+  '/10.jpg',
+  '/11.jpg',
+  '/12.jpg',
+  '/13.jpg',
+  '/14.jpg',
+  '/15.jpg',
+  '/16.jpg',
+  '/17.jpg',
   '/about_cyber_learner_1794421080619.jpg',
   '/journey_timeline_cyber_bg_1794434159318.jpg',
   '/knowledge_sharing_bg_1794434203204.jpg',
@@ -108,7 +118,7 @@ export function warmPortfolioCache(): void {
   const startWarmup = () => {
     // Even if already cached, gently pre-decode certificates & hero assets for zero scroll stutter
     const targets = alreadyReady
-      ? PORTFOLIO_ASSETS.slice(0, 24)
+      ? PORTFOLIO_ASSETS.slice(0, 44)
       : PORTFOLIO_ASSETS;
 
     runPreloadQueue(targets, alreadyReady ? 6 : 4).then(() => {

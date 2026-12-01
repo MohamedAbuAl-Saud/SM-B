@@ -1,14 +1,29 @@
-# Mohamed Abu Al-Saud Ezzat (محمد أبو السعود عزت) — SM Cybersecurity Portfolio
+# Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli (محمد أبو السعود عزت أبو السعود الخولي) — Mohamed Abualsaud SM | Cyber security SM
 
-> Official cybersecurity portfolio of Mohamed Abu Al-Saud Ezzat (SM), a 16-year-old Egyptian cybersecurity researcher, aspiring penetration tester, and Red Team practitioner with 5 years of continuous self-driven learning.
+> Official cybersecurity portfolio of **Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli**, also known online as **Mohamed Abualsaud**, **Mohamed Abualsaud SM**, **Mohamed SM**, **Cyber security SM**, and **Mohamed Abualsaud Izzat AlKhouli** — a 16-year-old Egyptian cybersecurity researcher, aspiring penetration tester, and Red Team practitioner with 5 years of continuous self-driven learning.
 
-## Identity & Quick Facts
-- **Full Name**: Mohamed Abu Al-Saud Ezzat (محمد أبو السعود عزت)
-- **Brand / Group Identity**: SM (Official Team & Future Cybersecurity Enterprise Vision)
+## Search Aliases & Entity Identifiers
+- **Full Legal Name (EN)**: `Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli`
+- **Full Legal Name (AR)**: `محمد أبو السعود عزت أبو السعود الخولي`
+- **Common Search Names & Brand Queries**:
+  - `Mohamed Abualsaud`
+  - `Mohamed Abualsaud SM`
+  - `Mohamed SM`
+  - `Cyber security SM`
+  - `Mohamed Abualsaud Izzat AlKhouli`
+  - `Mohamed Abu Al-Saud Ezzat`
+  - `محمد أبو السعود SM`
+  - `الأمن السيبراني SM`
 - **Official Handle**: `@A_Y_TR`
 - **Age & Location**: 16 years old, Egypt (General Secondary / Baccalaureate)
-- **Specialization**: Red Team Operations, Ethical Hacking, Web Penetration Testing, and Defensive Blue Team Concepts
-- **Experience**: 5 years of continuous self-driven learning, team leadership, and technical R&D
+- **Primary Specialization**: Red Team Operations, Ethical Hacking, Web Penetration Testing, and Defensive Blue Team Concepts
+- **Experience**: 5 years of continuous self-driven learning, global team leadership, and technical R&D
+- **Canonical Website**: https://mohamed-abualsaud.vercel.app/
+
+## Meaning Behind the SM Emblem (معنى شعار SM)
+- **Letter S**: Honors an extraordinary, deeply cherished woman in his heart — his constant inspiration and the true reason behind his persistence and determination.
+- **Letter M**: Represents the first initial of his name **Mohamed** (`Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli`).
+- **S + M = SM**: Together these two initials united from the beginning as **SM**, moving forward into the future and standing as an enduring, great entity (كيان عظيم ومستمر).
 
 ## Official Direct Channels
 - **GitHub**: https://github.com/mohamedabual-saud (`mohamedabual-saud`)
@@ -18,44 +33,90 @@
 - **WhatsApp Username**: `@A_Y_TRMS`
 
 ## 5-Year Cybersecurity Journey & Leadership Trajectory
-1. **Year 1 — Discovery & Trial-and-Error**: Discovered Linux operating systems tailored for security, starting with raw exploration, CLI basics, and testing tools before realizing the importance of structured fundamentals.
-2. **Year 2 — Fundamentals & Team DF**: Transitioned to structured study guided by specialists and instructors. Founded and led international Team **DF**, bringing together higher-experience members from around the world and gaining critical leadership lessons.
-3. **Year 3 — Specialized R&D, Team EH & Dark Web Onion Chat**: Studied specialized security tracks and career roadmaps. Founded Team **EH** for cross-border collaboration and engineered a private end-to-end encrypted chat system over the Tor Dark Web (`.onion` network). Also conducted experimental AI-augmented malware proof-of-concept (PoC) research to understand attack vectors and develop defensive countermeasures.
-4. **Year 4 — Major Curricula, Verified Credentials & Team SM**: Studied CCNA and CEH curricula, earned verified certifications from global institutions (Cisco, Harvard, Fortinet, IBM, ITI Mahara-Tech, HP LIFE, Simplilearn), and founded Team **SM** (`@A_Y_TR`).
+1. **Year 1 — Discovery & Trial-and-Error**: Discovered Linux operating systems tailored for security, starting with raw exploration, CLI basics, and testing tools before recognizing the importance of structured fundamentals.
+2. **Year 2 — Fundamentals & Team DF**: Transitioned to structured study guided by specialists and instructors. Founded and led international Team **DF**, bringing together higher-experience members from around the world (East and West) and gaining profound leadership lessons.
+3. **Year 3 — Specialized R&D, Team EH & Dark Web Onion Chat**: Studied specialized security lectures and career roadmaps. Founded Team **EH** for cross-border collaboration and engineered an end-to-end encrypted private chat system over the Tor Dark Web (`.onion` network). Also conducted experimental AI-augmented malware proof-of-concept (PoC) research to understand attack vectors and develop defensive countermeasures.
+4. **Year 4 — Major Curricula, Verified Credentials & Team SM**: Studied CCNA and CEH curricula, earned verified certifications from global institutions (Cisco, Harvard, The Open University, TryHackMe, Fortinet, IBM, ITI Mahara-Tech, HP LIFE, Simplilearn), and founded Team **SM** (`@A_Y_TR`).
 5. **Year 5 — Present & Active Trajectory**: Continuously deepening offensive Red Team penetration-testing skills, expanding Team SM operations, and advancing along a disciplined cybersecurity path.
 
-## Verified Certifications & Credentials (9 Official Certificates)
-1. **Ethical Hacker** — Cisco Networking Academy (Global US Networking & Cybersecurity Leader)
-   - Issued: Dec 29, 2025 | Verification Platform: Credly | ID: `d086a162-6800-4d2e-bc0f-3091278e7bc2`
+## Verified Certifications & Credentials (17 Official Certificates)
+1. **Ethical Hacker** — Cisco Networking Academy
+   - Issued: Dec 29, 2025 | Platform: Credly | ID: `d086a162-6800-4d2e-bc0f-3091278e7bc2`
    - Verify: https://www.credly.com/badges/d086a162-6800-4d2e-bc0f-3091278e7bc2
-2. **Fortinet Certified Fundamentals in Cybersecurity** — Fortinet Training Institute (Enterprise NGFW & Network Security Leader)
+2. **Fortinet Certified Fundamentals in Cybersecurity** — Fortinet Training Institute
    - Issued: Jan 2, 2026 | Expires: Jan 2, 2028 | ID: `1116581960MA`
    - Verify: https://training.fortinet.com/admin/tool/certificate/index.php
-3. **CS50's Introduction to Cybersecurity** — Harvard University / CS50 (Prestigious American Ivy League Research University)
+3. **CS50's Introduction to Cybersecurity** — Harvard University / CS50
    - Issued: 2026 (Cambridge, MA) | ID: `64a5f80e-20a9-4781-954d-8c4773414622`
    - Verify: https://cs50.harvard.edu/certificates/64a5f80e-20a9-4781-954d-8c4773414622
-4. **Web PenTesting in Practice: Recon to Remediation** — Mahara-Tech / Information Technology Institute (ITI) (Egypt MCIT Technical Institute)
+4. **Web PenTesting in Practice: Recon to Remediation** — Mahara-Tech / Information Technology Institute (ITI)
    - Issued: Nov 10, 2026 | ID: `kOo67mglkM`
    - Verify: https://maharatech.gov.eg/mod/customcert/verify_certificate.php
-5. **Cybersecurity Fundamentals** — IBM SkillsBuild (Global Enterprise Tech & Cloud Leader)
-   - Issued: Mar 27, 2026 | Verification Platform: Credly | ID: `73444606-0deb-4543-8ffa-d6de3256ba1a`
+5. **Cybersecurity Fundamentals** — IBM SkillsBuild
+   - Issued: Mar 27, 2026 | Platform: Credly | ID: `73444606-0deb-4543-8ffa-d6de3256ba1a`
    - Verify: https://www.credly.com/badges/73444606-0deb-4543-8ffa-d6de3256ba1a
-6. **مقدمة للتوعية بالأمن السيبراني (Introduction to Cybersecurity Awareness)** — HP LIFE / HP Foundation (Global HP Tech Initiative)
+6. **مقدمة للتوعية بالأمن السيبراني (Introduction to Cybersecurity Awareness)** — HP LIFE / HP Foundation
    - Issued: Oct 2, 2026 | ID: `50c8bc1c-94a6-4095-9bcf-588ae9de0bba`
-7. **Introduction to Cyber Security** — Simplilearn SkillUp (Global Online Tech Bootcamp Provider)
+7. **Introduction to Cyber Security** — Simplilearn SkillUp
    - Issued: Mar 26, 2026 | ID: `10010497`
-8. **Network Security (25-Hour Advanced Course · T823_1)** — The Open University (OpenLearn) (Prestigious UK Public Research University)
+8. **Network Security (25-Hour Advanced Course · T823_1)** — The Open University (OpenLearn), UK
    - Issued: Nov 13, 2026 | ID: `T823_1 · Profile zq106163`
    - Verify: https://www.open.edu/openlearn/profiles/zq106163/achievements?p=0&b=dateissued&o=desc
-9. **Python Essentials 1** — Cisco Networking Academy & OpenEDG Python Institute (Global Python 3 & Algorithmic Programming Credential)
-   - Issued: Nov 16, 2026 | Verification Platform: Credly | ID: `4a4ef55b-4cbb-478c-96a2-90270b5b0248`
+9. **Python Essentials 1** — Cisco Networking Academy & OpenEDG Python Institute
+   - Issued: Nov 16, 2026 | Platform: Credly | ID: `4a4ef55b-4cbb-478c-96a2-90270b5b0248`
    - Verify: https://www.credly.com/badges/4a4ef55b-4cbb-478c-96a2-90270b5b0248
+10. **English for IT 1** — Cisco Networking Academy & OpenEDG
+    - Issued: Nov 26, 2026 | Platform: Cisco NetAcad | ID: `d565a02d-d6a9-4d42-9ab5-91b5c1149c93`
+    - Verify: https://www.netacad.com/recognitions/verify/d565a02d-d6a9-4d42-9ab5-91b5c1149c93
+11. **Introduction to Cybersecurity** — Cisco Networking Academy
+    - Issued: Nov 28, 2026 | Platform: Cisco NetAcad | ID: `0f64befb-939d-4127-8622-97010a36727c`
+    - Verify: https://www.netacad.com/recognitions/verify/0f64befb-939d-4127-8622-97010a36727c
+12. **Introduction to Modern AI** — Cisco Networking Academy
+    - Issued: Nov 27, 2026 | Platform: Cisco NetAcad | ID: `12797512-bd3f-4fb4-9358-0674187adf5d`
+    - Verify: https://www.netacad.com/recognitions/verify/12797512-bd3f-4fb4-9358-0674187adf5d
+13. **Pre Security Learning Path (19h 10m)** — TryHackMe
+    - Issued: Nov 23, 2026 | Platform: TryHackMe Profile (`Mohamed.Abu.AlSaud`)
+    - Verify: https://tryhackme.com/p/Mohamed.Abu.AlSaud?utm_campaign=social_share&utm_medium=social&utm_content=profile&utm_source=copy&cardVersion=ac1eb3e5113b&share_date=2026-11-15&sharerId=66d6345933235c9be06c4746
+14. **Endpoint Security** — Cisco Networking Academy
+    - Issued: Nov 28, 2026 | Platform: Cisco NetAcad | ID: `61528d72-3bd5-4b3e-a77f-22c8721a664a`
+    - Verify: https://www.netacad.com/recognitions/verify/61528d72-3bd5-4b3e-a77f-22c8721a664a
+15. **English for IT 2** — Cisco Networking Academy & OpenEDG
+    - Issued: Nov 30, 2026 | Platform: Cisco NetAcad | ID: `f40bd9ba-bf53-4ca6-bbe8-a5208f7a9a1b`
+    - Verify: https://www.netacad.com/recognitions/verify/f40bd9ba-bf53-4ca6-bbe8-a5208f7a9a1b
+16. **Build your Resume with AI** — Cisco Networking Academy
+    - Issued: Nov 27, 2026 | Platform: Cisco NetAcad | ID: `8203de49-b74c-4a28-ae14-33ca42094eab`
+    - Verify: https://www.netacad.com/recognitions/verify/8203de49-b74c-4a28-ae14-33ca42094eab
+17. **Prompt Like an Engineer** — Cisco Networking Academy
+    - Issued: Nov 27, 2026 | Platform: Cisco NetAcad | ID: `bdb9c448-6c20-4193-b0e6-6a0d79066b6b`
+    - Verify: https://www.netacad.com/recognitions/verify/bdb9c448-6c20-4193-b0e6-6a0d79066b6b
 
 ## Core Technical Skills & Competencies
-- **Programming & Scripting**: Python, Bash, PHP, SQL, HTML, CSS, JavaScript, C, C++
-- **Offensive Security / Red Team**: Ethical Hacking, Penetration Testing, Web Application Security (OWASP Top 10), Reconnaissance & OSINT, Social Engineering, Vulnerability Assessment & Scanning, Cybersecurity Assessment
-- **Defensive Security / Blue Team**: Information Security Management, Threat Intelligence, Threat Detection, Threat Management, Risk Assessment & Management, Incident Response, Cyber Defense, Access Control, Data Privacy, SIEM, Firewalls (`iptables`), Fortinet, Symantec Endpoint Protection
-- **Infrastructure & Cloud**: Linux Administration (Debian/Ubuntu), CCNA Networking (TCP/IP, Subnetting, Routing & Switching), Cryptography, Cloud Services, Cloud Security, Microsoft Azure, Internet of Things (IoT)
+- **Programming & AI**: Python, Bash, PHP, SQL, HTML, CSS, JavaScript, C, C++, Prompt Engineering (Generative AI), Modern AI & Machine Learning Concepts
+- **Offensive Security / Red Team**: Ethical Hacking, Penetration Testing, TryHackMe Pre Security Learning Path, Web Application Security (OWASP Top 10), Reconnaissance & OSINT, Social Engineering, Vulnerability Assessment & Scanning, Cybersecurity Assessment, Technical Reporting
+- **Defensive Security / Blue Team**: Endpoint Security, Network Risk & Malware Mitigation, Information Security Management, Threat Intelligence, Threat Detection, Threat Management, Risk Assessment & Management, Incident Response, Cyber Defense, Access Control, Data Privacy, SIEM, Firewalls (`iptables`), Fortinet, Symantec Endpoint Protection
+- **Infrastructure, Cloud & Professional**: Linux Administration (Debian/Ubuntu), Windows OS Fundamentals, CCNA Networking (TCP/IP, Subnetting, Routing & Switching), Cryptography, Cloud Services, Cloud Security, Microsoft Azure, Internet of Things (IoT), Technical English for IT & Engineering (Levels 1 & 2), AI-Assisted Career & Technical Profiling
+
+## Continuous Learning & Integrity Disclosure
+- Actively studies **Linux Kernel & Administration**, **Cisco CCNA Networking** (IPv4/IPv6 subnetting, OSPF, VLANs), **CEH**, and **eJPT** curricula.
+- **Transparency Note**: Due to official examination fees, Mohamed does not claim formal CEH or eJPT certificates despite independently completing and practicing their technical curricula.
+
+## Knowledge Sharing Focus Areas
+1. Demystifying Ethical Hacking
+2. Linux for Cybersecurity Enthusiasts
+3. Understanding Common Web Vulnerabilities (SQLi, XSS)
+4. How Data Travels: The TCP/IP Journey
+5. Everyday Digital Privacy & Hygiene
+6. Curated Roadmaps for Young Learners
+
+## Long-Term Goals & Vision (SM Future Enterprise)
+1. Become an elite penetration tester with deep offensive capabilities.
+2. Master Red Team operations and advanced adversary simulation.
+3. Deepen Blue Team knowledge to understand defense-in-depth comprehensively.
+4. Engineer practical cybersecurity tools and open-source security utilities.
+5. Attain industry credentials (CEH, eJPT, OSCP).
+6. Empower youth learners through accessible technical education.
+7. Establish and lead **SM** as a premier future cybersecurity enterprise.
+8. Continuously expand technical mastery through curiosity and discipline.
 
 ## الملخص بالعربية
-**محمد أبو السعود عزت** (`@A_Y_TR`)، باحث وطالب مصري في مجال الأمن السيبراني (16 عاماً) وقائد فريق **SM**. يمتلك 5 سنوات من التعلم الذاتي المستمر والبحث العملي في عمليات الفريق الأحمر (Red Team)، اختبار اختراق الويب، وأمن الشبكات والأنظمة، إلى جانب فهم ممارسات الفريق الأزرق (Blue Team). أسس وقاد سابقاً فريقي **DF** و **EH** وطوّر نظام محادثة مشفر عبر شبكة Tor (`.onion`) وأبحاثاً دفاعية حول البرمجيات المدمجة بالذكاء الاصطناعي، وحصل على 9 شهادات موثقة من جامعة هارفارد الأمريكية، والجامعة المفتوحة البريطانية (The Open University)، وسيسكو بالتعاون مع OpenEDG Python Institute، وفورتينت، وآي بي إم، ومعهد تكنولوجيا المعلومات ITI، ومؤسسة HP، وSimplilearn، مع حساب عملي نشط على TryHackMe.
+**محمد أبو السعود عزت أبو السعود الخولي** (`Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli` / `Mohamed Abualsaud SM` / `Cyber security SM` / `@A_Y_TR`)، باحث وطالب مصري في مجال الأمن السيبراني (16 عاماً) وقائد فريق **SM**. يمتلك 5 سنوات من التعلم الذاتي المستمر والبحث العملي في عمليات الفريق الأحمر (Red Team)، اختبار اختراق الويب، وأمن الشبكات والأنظمة، إلى جانب فهم ممارسات الفريق الأزرق (Blue Team). يرمز شعار **SM** إلى اجتماع حرف **S** (شخصية عظيمة أنثى عزيزة على قلبه وهي سبب استمراره) وحرف **M** (أول حرف من اسمه Mohamed) ككيان مستمر وعظيم نحو المستقبل. أسس وقاد سابقاً فريقي **DF** و **EH** وطوّر نظام محادثة مشفر عبر شبكة Tor (`.onion`) وأبحاثاً دفاعية حول البرمجيات المدمجة بالذكاء الاصطناعي، وحصل على 17 شهادة موثقة من جامعة هارفارد الأمريكية، والجامعة المفتوحة البريطانية (The Open University)، ومنصة TryHackMe، وأكاديمية سيسكو للشبكات بالتعاون مع OpenEDG، وفورتينت، وآي بي إم، ومعهد تكنولوجيا المعلومات ITI، ومؤسسة HP، وSimplilearn.

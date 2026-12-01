@@ -77,7 +77,7 @@ export const ContinuousLearning: React.FC<ContinuousLearningProps> = ({ language
   }[language];
 
   return (
-    <section className="py-20 bg-black relative border-t border-zinc-900">
+    <section className="py-20 bg-transparent relative border-t border-zinc-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}

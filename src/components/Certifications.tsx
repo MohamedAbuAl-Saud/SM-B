@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Language, CertificateItem } from '../types';
 import { certificatesData } from '../data/portfolioData';
 import { CertificateModal } from './CertificateModal';
+import { playCyberSuccess, playCyberModalOpen } from '../utils/cyberAudio';
 import { Shield, ExternalLink, Copy, Check, Eye, Award, Calendar, CheckCircle2 } from 'lucide-react';
 
 interface CertificationsProps {
@@ -15,8 +16,14 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
 
   const handleCopy = (id: string) => {
     navigator.clipboard.writeText(id);
+    playCyberSuccess();
     setCopiedId(id);
     setTimeout(() => setCopiedId(null), 2000);
+  };
+
+  const openCertificate = (cert: CertificateItem) => {
+    playCyberModalOpen();
+    setSelectedCert(cert);
   };
 
   const handleImageError = (certId: number) => {
@@ -27,20 +34,20 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
     en: {
       kicker: '04 · ACADEMIC & TECHNICAL ACCREDITATION',
       title: 'Official Certifications & Verified Credentials',
-      subtitle: 'Original certifications completed through globally renowned institutions including Harvard University (USA), The Open University (UK), Cisco, Fortinet, ITI, and IBM.',
+      subtitle: 'Original certifications completed through globally renowned institutions including Harvard University (USA), The Open University (UK), TryHackMe, Cisco NetAcad, OpenEDG, Fortinet, ITI, and IBM.',
       viewOriginal: 'View Original Certificate',
       copyCode: 'Copy Verification Code',
       copied: 'Code Copied!',
       verifyOfficial: 'Official Verification Link',
       noDirectUrl: 'Official ID for platform verification',
       noticeTitle: 'Integrity & Verification Guarantee',
-      noticeText: 'All verification IDs and credentials correspond to completed official coursework. External verification links redirect directly to issuing platforms (Credly, Harvard, The Open University, Fortinet, ITI).',
+      noticeText: 'All verification IDs and credentials correspond to completed official coursework. External verification links redirect directly to issuing platforms (Credly, Cisco NetAcad, TryHackMe, Harvard, The Open University, Fortinet, ITI).',
       careerValueLabel: 'Market Value:',
     },
     ar: {
       kicker: '04 · الاعتمادات الأكاديمية والتقنية',
       title: 'الشهادات الرسمية والاعتمادات الموثقة',
-      subtitle: 'شهادات أصلية تم إتمامها بنجاح عبر أعرق الجامعات والمؤسسات العالمية والمحلية، بما في ذلك جامعة هارفارد الأمريكية، والجامعة المفتوحة البريطانية، وسيسكو، وفورتينت، وITI، وآي بي إم.',
+      subtitle: 'شهادات أصلية تم إتمامها بنجاح عبر أعرق الجامعات والمنصات العالمية والمحلية، بما في ذلك جامعة هارفارد الأمريكية، والجامعة المفتوحة البريطانية، وTryHackMe، وأكاديمية سيسكو، وOpenEDG، وفورتينت، وITI، وآي بي إم.',
       viewOriginal: 'عرض الشهادة الأصلية',
       copyCode: 'نسخ كود التحقق',
       copied: 'تم النسخ!',
@@ -53,7 +60,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
   }[language];
 
   return (
-    <section id="certifications" className="py-24 bg-black relative border-t border-zinc-900">
+    <section id="certifications" className="py-24 bg-transparent relative border-t border-zinc-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
@@ -78,7 +85,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
           </div>
         </div>
 
-        {/* 8 Certificates Cards Grid */}
+        {/* Certificates Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {certificatesData.map((cert) => {
             const isCopied = copiedId === cert.verificationId;
@@ -92,7 +99,8 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                 <div>
                   {/* Certificate Image Frame */}
                   <div
-                    onClick={() => setSelectedCert(cert)}
+                    onClick={() => openCertificate(cert)}
+                    data-sound="custom"
                     className={`relative aspect-[16/10] border-b border-zinc-900 overflow-hidden cursor-pointer group-hover:brightness-105 transition-all ${
                       cert.isPortrait ? 'bg-zinc-950 p-1.5 flex items-center justify-center' : 'bg-black'
                     }`}
@@ -204,6 +212,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
 
                       <button
                         onClick={() => handleCopy(cert.verificationId)}
+                        data-sound="custom"
                         type="button"
                         className="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-[#FF2638] border border-zinc-800 transition-colors shrink-0 cursor-pointer"
                         title={t.copyCode}
@@ -219,7 +228,8 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                   <div className="flex items-center gap-2 pt-3">
                     {/* View Certificate Button */}
                     <button
-                      onClick={() => setSelectedCert(cert)}
+                      onClick={() => openCertificate(cert)}
+                      data-sound="custom"
                       type="button"
                       className="flex-1 py-2 px-3 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-xs font-semibold text-white transition-colors cursor-pointer flex items-center justify-center gap-1.5"
                     >
