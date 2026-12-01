@@ -1,8 +1,9 @@
-const CACHE_NAME = 'sm-portfolio-cache-v6';
+const CACHE_NAME = 'sm-portfolio-cache-v7';
 
 const PRECACHE_ASSETS = [
   '/',
   '/SM.jpg',
+  '/assets/aistudio/image_ab889ab9__1__3e662329.jpg',
   '/ic.png',
   '/favicon.png',
   '/llms.txt',

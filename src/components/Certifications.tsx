@@ -32,7 +32,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
 
   const t = {
     en: {
-      kicker: '04 · ACADEMIC & TECHNICAL ACCREDITATION',
+      kicker: '05 · ACADEMIC & TECHNICAL ACCREDITATION',
       title: 'Official Certifications & Verified Credentials',
       subtitle: 'Original certifications completed through globally renowned institutions including Harvard University (USA), The Open University (UK), TryHackMe, Cisco NetAcad, OpenEDG, Fortinet, ITI, and IBM.',
       viewOriginal: 'View Original Certificate',
@@ -45,7 +45,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
       careerValueLabel: 'Market Value:',
     },
     ar: {
-      kicker: '04 · الاعتمادات الأكاديمية والتقنية',
+      kicker: '05 · الاعتمادات الأكاديمية والتقنية',
       title: 'الشهادات الرسمية والاعتمادات الموثقة',
       subtitle: 'شهادات أصلية تم إتمامها بنجاح عبر أعرق الجامعات والمنصات العالمية والمحلية، بما في ذلك جامعة هارفارد الأمريكية، والجامعة المفتوحة البريطانية، وTryHackMe، وأكاديمية سيسكو، وOpenEDG، وفورتينت، وITI، وآي بي إم.',
       viewOriginal: 'عرض الشهادة الأصلية',
@@ -60,25 +60,25 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
   }[language];
 
   return (
-    <section id="certifications" className="py-24 bg-transparent relative border-t border-zinc-900">
+    <section id="certifications" className="py-14 sm:py-16 bg-transparent relative border-t border-zinc-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="flex flex-col mb-12">
-          <span className="text-xs font-mono-data tracking-widest text-[#FF2638] uppercase font-bold">
+        <div className="flex flex-col mb-8">
+          <span className="text-[11px] font-mono-data tracking-widest text-[#FF2638] uppercase font-bold">
             {t.kicker}
           </span>
-          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-white mt-2">
+          <h2 className="text-xl sm:text-3xl font-bold tracking-tight text-white mt-1.5">
             {t.title}
           </h2>
-          <p className="mt-2 text-sm sm:text-base text-[#9CA3AF] max-w-2xl">
+          <p className="mt-1.5 text-xs sm:text-sm text-[#9CA3AF] max-w-2xl">
             {t.subtitle}
           </p>
 
           {/* Verification Notice */}
-          <div className="mt-4 p-4 rounded-xl cyber-glass-box flex items-start gap-3 max-w-3xl">
-            <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
-            <div className="text-xs text-[#9CA3AF] leading-relaxed">
+          <div className="mt-3 p-3.5 rounded-xl cyber-glass-box border-blue-500/20 flex items-start gap-2.5 max-w-3xl">
+            <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
+            <div className="text-[11px] sm:text-xs text-[#9CA3AF] leading-relaxed">
               <span className="text-white font-bold">{t.noticeTitle}: </span>
               {t.noticeText}
             </div>
@@ -86,7 +86,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
         </div>
 
         {/* Certificates Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {certificatesData.map((cert) => {
             const isCopied = copiedId === cert.verificationId;
             const hasImgError = failedImages[cert.id];
@@ -97,7 +97,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                 className="rounded-2xl cyber-glass-box flex flex-col justify-between overflow-hidden group"
               >
                 <div>
-                  {/* Certificate Image Frame */}
+                  {/* Certificate Image Frame (restored full aspect-[16/10]) */}
                   <div
                     onClick={() => openCertificate(cert)}
                     data-sound="custom"
@@ -146,17 +146,17 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                     </div>
 
                     {/* Top right index badge */}
-                    <div className="absolute top-2.5 right-2.5 rtl:right-auto rtl:left-2.5 px-2 py-0.5 rounded bg-black/90 border border-zinc-800 text-[10px] font-mono-data text-white font-bold">
+                    <div className="absolute top-2.5 right-2.5 rtl:right-auto rtl:left-2.5 px-2 py-0.5 rounded-full bg-black/90 border border-blue-500/35 text-[10px] font-mono-data text-blue-300 font-bold">
                       #{cert.id}
                     </div>
                   </div>
 
                   {/* Content */}
-                  <div className="p-5">
+                  <div className="p-4 sm:p-5">
                     {/* Institution & Role */}
                     <div className="mb-2">
                       <div className="text-xs font-mono-data text-[#FF2638] font-semibold flex items-center gap-1.5">
-                        <Shield className="w-3.5 h-3.5 shrink-0" />
+                        <Shield className="w-3.5 h-3.5 shrink-0 text-blue-400" />
                         <span>{language === 'en' ? cert.institution : cert.institutionAr}</span>
                       </div>
                       {(cert.institutionAbout || cert.institutionAboutAr) && (
@@ -167,7 +167,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                     </div>
 
                     {/* Course Title */}
-                    <h3 className="text-base font-bold text-white mb-2 leading-snug">
+                    <h3 className="text-sm sm:text-base font-bold text-white mb-2 leading-snug">
                       {language === 'en' ? cert.courseTitle : cert.courseTitleAr}
                     </h3>
 
@@ -179,7 +179,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                     {/* Career / Practical Value */}
                     {(cert.careerValue || cert.careerValueAr) && (
                       <div className="mb-3 p-2.5 rounded-lg bg-zinc-950/70 border border-zinc-800/80 text-[11px] text-[#D1D5DB] leading-relaxed">
-                        <span className="text-emerald-400 font-bold">{t.careerValueLabel} </span>
+                        <span className="text-blue-400 font-bold">{t.careerValueLabel} </span>
                         {language === 'en' ? cert.careerValue : cert.careerValueAr}
                       </div>
                     )}
@@ -187,7 +187,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                     {/* Dates */}
                     {cert.issueDate && (
                       <div className="flex items-center gap-1.5 text-[11px] text-[#9CA3AF] font-mono-data mb-3">
-                        <Calendar className="w-3.5 h-3.5 text-emerald-400" />
+                        <Calendar className="w-3.5 h-3.5 text-blue-400 shrink-0" />
                         <span>
                           {language === 'en' ? `Issued: ${cert.issueDate}` : `الإصدار: ${cert.issueDateAr || cert.issueDate}`}
                         </span>
@@ -224,7 +224,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                 </div>
 
                 {/* Card Footer Actions */}
-                <div className="p-5 pt-0 border-t border-zinc-900 flex flex-col gap-2 mt-2">
+                <div className="p-4 sm:p-5 pt-0 border-t border-zinc-900 flex flex-col gap-2 mt-1">
                   <div className="flex items-center gap-2 pt-3">
                     {/* View Certificate Button */}
                     <button
@@ -233,7 +233,7 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
                       type="button"
                       className="flex-1 py-2 px-3 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-xs font-semibold text-white transition-colors cursor-pointer flex items-center justify-center gap-1.5"
                     >
-                      <Eye className="w-3.5 h-3.5 text-[#FF2638]" />
+                      <Eye className="w-3.5 h-3.5 text-blue-400" />
                       <span>{t.viewOriginal}</span>
                     </button>
 
@@ -268,10 +268,10 @@ export const Certifications: React.FC<CertificationsProps> = ({ language }) => {
             <img
               src="/roadmap_deepening_cyber_bg_1794430824138.jpg"
               alt="Cyber Roadmap & Continuous Deepening"
-              className="w-full h-full object-cover object-center opacity-40 group-hover:opacity-50 transition-opacity duration-300"
+              className="w-full h-full object-cover object-center opacity-50 group-hover:opacity-60 transition-opacity duration-300"
               decoding="async"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/75 to-black/40" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/65 to-black/35" />
             <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-transparent to-black/85" />
           </div>
 

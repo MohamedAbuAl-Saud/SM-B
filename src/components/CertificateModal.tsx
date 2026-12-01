@@ -32,19 +32,17 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
       {/* Backdrop click to dismiss */}
       <div className="absolute inset-0" onClick={handleClose} />
 
-      <div className="relative z-10 w-full max-w-4xl max-h-[92dvh] flex flex-col bg-zinc-950 border border-zinc-900 rounded-2xl overflow-hidden shadow-2xl">
+      <div className="relative z-10 w-full max-w-3xl max-h-[76dvh] sm:max-h-[78dvh] flex flex-col bg-zinc-950 border border-zinc-900 rounded-2xl overflow-hidden shadow-2xl">
         
         {/* Top Header */}
-        <div className="px-3.5 sm:px-6 py-3 sm:py-4 bg-black border-b border-zinc-900 flex items-center justify-between gap-2.5 sm:gap-4 shrink-0">
-          <div className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
-            <div className="w-8 h-8 rounded-lg bg-[#FF2638]/20 border border-[#FF2638] flex items-center justify-center shrink-0">
-              <Award className="w-4 h-4 text-[#FF2638]" />
-            </div>
+        <div className="px-3.5 sm:px-5 py-2 sm:py-3 bg-black border-b border-zinc-900 flex items-center justify-between gap-2.5 sm:gap-4 shrink-0">
+          <div className="flex items-center gap-2 min-w-0 flex-1">
+            <Award className="w-4 h-4 sm:w-5 sm:h-5 text-[#FF2638] shrink-0" />
             <div className="min-w-0 flex-1">
-              <div className="text-[10px] sm:text-xs font-mono-data text-[#FF2638] font-bold truncate">
+              <div className="text-[10px] sm:text-xs font-mono-data text-blue-400 font-bold truncate">
                 CERTIFICATE #{cert.id} · {cert.verificationPlatform || 'OFFICIAL RECORD'}
               </div>
-              <h3 className="text-xs sm:text-base font-bold text-white leading-snug line-clamp-2 sm:truncate">
+              <h3 className="text-xs sm:text-sm font-bold text-white leading-snug line-clamp-1 sm:truncate">
                 {language === 'en' ? cert.courseTitle : cert.courseTitleAr}
               </h3>
             </div>
@@ -54,19 +52,19 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
             onClick={handleClose}
             data-sound="custom"
             type="button"
-            className="p-2 text-white bg-zinc-900 hover:bg-[#FF2638] border border-zinc-800 hover:border-[#FF2638] rounded-lg transition-colors cursor-pointer shrink-0"
+            className="p-1.5 text-white bg-zinc-900 hover:bg-[#FF2638] border border-zinc-800 hover:border-[#FF2638] rounded-lg transition-colors cursor-pointer shrink-0"
             aria-label="Close modal"
           >
-            <X className="w-4 h-4 sm:w-5 sm:h-5" />
+            <X className="w-4 h-4" />
           </button>
         </div>
 
         {/* Modal Body */}
-        <div className="p-3.5 sm:p-6 overflow-y-auto space-y-4 sm:space-y-6">
+        <div className="p-3 sm:p-4 overflow-y-auto space-y-3">
           
-          {/* Certificate Image Frame */}
+          {/* Certificate Image Frame (compact modal height) */}
           <div className={`relative w-full rounded-xl overflow-hidden bg-black border border-zinc-900 flex items-center justify-center ${
-            cert.isPortrait ? 'h-[52vh] sm:h-[62vh] bg-zinc-950 p-2' : 'aspect-[16/10] sm:aspect-[16/9]'
+            cert.isPortrait ? 'h-[28vh] sm:h-[34vh] bg-zinc-950 p-1.5' : 'h-36 sm:h-[210px] md:h-[235px]'
           }`}>
             {!imgError ? (
               <img
@@ -77,28 +75,28 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
               />
             ) : (
               /* High-fidelity stylized certificate fallback when local jpg is not dropped in yet */
-              <div className="w-full h-full p-6 sm:p-10 flex flex-col items-center justify-between text-center bg-black border border-zinc-800 relative">
-                <div className="flex items-center justify-between w-full border-b border-zinc-800 pb-4">
-                  <div className="text-xs font-mono-data text-[#9CA3AF]">OFFICIAL VERIFIED BADGE</div>
-                  <div className="text-xs font-mono-data text-[#FF2638] font-bold">SM CYBERSECURITY</div>
+              <div className="w-full h-full p-4 sm:p-6 flex flex-col items-center justify-between text-center bg-black border border-zinc-800 relative">
+                <div className="flex items-center justify-between w-full border-b border-zinc-800 pb-2">
+                  <div className="text-[11px] font-mono-data text-[#9CA3AF]">OFFICIAL VERIFIED BADGE</div>
+                  <div className="text-[11px] font-mono-data text-[#FF2638] font-bold">SM CYBERSECURITY</div>
                 </div>
 
-                <div className="my-auto py-4 space-y-3 max-w-xl">
-                  <div className="w-12 h-12 mx-auto rounded-full bg-[#FF2638]/10 border border-[#FF2638] flex items-center justify-center">
-                    <Shield className="w-6 h-6 text-[#FF2638]" />
+                <div className="my-auto py-2 space-y-1.5 max-w-xl">
+                  <div className="w-9 h-9 mx-auto rounded-full bg-[#FF2638]/10 border border-[#FF2638] flex items-center justify-center">
+                    <Shield className="w-4 h-4 text-[#FF2638]" />
                   </div>
-                  <div className="text-xs font-mono-data text-[#9CA3AF] uppercase">
+                  <div className="text-[11px] font-mono-data text-[#9CA3AF] uppercase">
                     {language === 'en' ? cert.institution : cert.institutionAr}
                   </div>
-                  <h2 className="text-xl sm:text-2xl font-bold text-white">
+                  <h2 className="text-base sm:text-lg font-bold text-white">
                     {language === 'en' ? cert.courseTitle : cert.courseTitleAr}
                   </h2>
-                  <p className="text-xs text-[#9CA3AF] leading-relaxed max-w-md mx-auto">
+                  <p className="text-[11px] text-[#9CA3AF] leading-relaxed max-w-md mx-auto">
                     {language === 'en' ? cert.description : cert.descriptionAr}
                   </p>
                 </div>
 
-                <div className="w-full pt-3 border-t border-zinc-800 flex items-center justify-between text-xs font-mono-data text-[#9CA3AF]">
+                <div className="w-full pt-2 border-t border-zinc-800 flex items-center justify-between text-[11px] font-mono-data text-[#9CA3AF]">
                   <span>CODE: {cert.verificationId}</span>
                   <span>{cert.issueDate || 'VERIFIED RECORD'}</span>
                 </div>
@@ -107,18 +105,18 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
           </div>
 
           {/* Details & Actions Panel */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             
             {/* Left: Metadata */}
-            <div className="p-4 rounded-xl bg-black border border-zinc-800 space-y-2 text-xs">
+            <div className="p-3 rounded-xl bg-black border border-zinc-800 space-y-1.5 text-[11px]">
               <div className="flex items-start gap-2 text-[#9CA3AF]">
-                <Award className="w-4 h-4 text-[#FF2638] shrink-0 mt-0.5" />
+                <Award className="w-3.5 h-3.5 text-[#FF2638] shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-white block">
                     {language === 'en' ? cert.institution : cert.institutionAr}
                   </span>
                   {(cert.institutionAbout || cert.institutionAboutAr) && (
-                    <span className="text-[11px] text-[#9CA3AF] block mt-0.5">
+                    <span className="text-[10px] text-[#9CA3AF] block mt-0.5">
                       {language === 'en' ? cert.institutionAbout : cert.institutionAboutAr}
                     </span>
                   )}
@@ -127,7 +125,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
               
               {cert.issueDate && (
                 <div className="flex items-center gap-2 text-[#9CA3AF]">
-                  <Calendar className="w-4 h-4 text-emerald-400" />
+                  <Calendar className="w-3.5 h-3.5 text-blue-400" />
                   <span>
                     {language === 'en' ? `Issued: ${cert.issueDate}` : `تاريخ الإصدار: ${cert.issueDateAr || cert.issueDate}`}
                   </span>
@@ -139,23 +137,23 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ cert, langua
                 </div>
               )}
 
-              <div className="pt-2 text-[#9CA3AF] leading-relaxed">
+              <div className="pt-1.5 text-[#9CA3AF] leading-relaxed">
                 {language === 'en' ? cert.description : cert.descriptionAr}
               </div>
 
               {(cert.careerValue || cert.careerValueAr) && (
-                <div className="pt-2 text-emerald-300/90 leading-relaxed border-t border-zinc-900">
-                  <strong className="text-emerald-400">{language === 'en' ? 'Market Value: ' : 'القيمة في سوق العمل: '}</strong>
+                <div className="pt-1.5 text-emerald-300/90 leading-relaxed border-t border-zinc-900">
+                  <strong className="text-blue-400">{language === 'en' ? 'Market Value: ' : 'القيمة في سوق العمل: '}</strong>
                   {language === 'en' ? cert.careerValue : cert.careerValueAr}
                 </div>
               )}
             </div>
 
             {/* Right: Verification Tools */}
-            <div className="p-4 rounded-xl bg-black border border-zinc-800 flex flex-col justify-between space-y-4">
+            <div className="p-3 rounded-xl bg-black border border-zinc-800 flex flex-col justify-between space-y-3">
               <div>
-                <div className="text-[11px] font-mono-data text-[#9CA3AF] flex items-center gap-1.5 mb-1.5">
-                  <Hash className="w-3.5 h-3.5 text-[#FF2638]" />
+                <div className="text-[10px] font-mono-data text-[#9CA3AF] flex items-center gap-1.5 mb-1">
+                  <Hash className="w-3 h-3 text-[#FF2638]" />
                   <span>{language === 'en' ? 'VERIFICATION IDENTIFIER' : 'معرّف التحقق الرسمي'}</span>
                 </div>
                 <div className="p-2.5 rounded-lg bg-zinc-900 border border-zinc-800 font-mono-data text-xs text-white break-all flex items-center justify-between gap-2">

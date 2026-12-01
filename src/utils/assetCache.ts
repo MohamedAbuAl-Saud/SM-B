@@ -1,8 +1,9 @@
 const CACHE_COOKIE_NAME = 'sm_cache_ready';
-const CACHE_STORAGE_FLAG = 'sm_assets_cached_v5';
+const CACHE_STORAGE_FLAG = 'sm_assets_cached_v7';
 
 export const PORTFOLIO_ASSETS: string[] = [
   '/SM.jpg',
+  '/assets/aistudio/image_ab889ab9__1__3e662329.jpg',
   '/ic.png',
   '/favicon.png',
   '/icons/github.svg',

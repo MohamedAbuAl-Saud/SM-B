@@ -36,7 +36,7 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
   }[language];
 
   return (
-    <section id="home" className="relative py-24 sm:py-32 flex items-center pt-24 pb-20 overflow-hidden bg-black">
+    <section id="home" className="relative py-20 sm:py-24 flex items-center pt-20 pb-14 overflow-hidden bg-black">
       {/* Full-width, full-height Homepage Background Image: SM.jpg */}
       <div className="absolute inset-0 z-0">
         <img
@@ -54,8 +54,12 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-black/30" />
         <div className="absolute inset-0 bg-gradient-to-r from-black via-black/90 via-45% to-transparent max-w-4xl rtl:bg-gradient-to-l" />
         <div
-          className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full pointer-events-none"
-          style={{ background: 'radial-gradient(circle, rgba(255,38,56,0.12) 0%, transparent 70%)' }}
+          className="absolute top-1/4 left-1/4 w-80 h-80 rounded-full pointer-events-none"
+          style={{ background: 'radial-gradient(circle, rgba(255,38,56,0.1) 0%, transparent 70%)' }}
+        />
+        <div
+          className="absolute bottom-1/4 right-1/3 w-72 h-72 rounded-full pointer-events-none"
+          style={{ background: 'radial-gradient(circle, rgba(59,130,246,0.08) 0%, transparent 70%)' }}
         />
       </div>
 
@@ -73,7 +77,7 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
 
             {/* Main Name with the rest after Mohamed in Cyber Red #FF2638 */}
             <div>
-              <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.08]">
+              <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-[1.1]">
                 {language === 'en' ? (
                   <>
                     MOHAMED <span className="text-[#FF2638]">ABU AL-SAUD EZZAT</span>
@@ -84,19 +88,19 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
                   </>
                 )}
               </h1>
-              <p className="mt-2 text-xs sm:text-sm font-mono-data text-white/80 tracking-wide">
+              <p className="mt-1.5 text-[11px] sm:text-xs font-mono-data text-blue-300/85 tracking-wide">
                 {t.fullName}
               </p>
-              <div className="mt-2.5 flex flex-wrap items-center gap-2">
-                <span className="px-3.5 py-1 rounded-full bg-[#FF2638]/15 border border-[#FF2638]/40 text-xs font-mono-data font-bold text-[#FF2638] shadow-[0_0_12px_rgba(255,38,56,0.25)]">
+              <div className="mt-2 flex flex-wrap items-center gap-2">
+                <span className="px-3 py-0.5 rounded-full bg-[#FF2638]/15 border border-[#FF2638]/40 text-[11px] font-mono-data font-bold text-[#FF2638] shadow-[0_0_10px_rgba(255,38,56,0.22)]">
                   @A_Y_TR
                 </span>
-                <span className="px-3.5 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-mono-data font-bold text-blue-400">
+                <span className="px-3 py-0.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-[11px] font-mono-data font-bold text-blue-400">
                   {language === 'en' ? 'SM Team Leader' : 'قائد تيم SM'}
                 </span>
               </div>
-              <p className="mt-3 text-lg sm:text-2xl font-medium text-[#FF2638] flex items-center gap-2">
-                <Terminal className="w-5 h-5 shrink-0" />
+              <p className="mt-2.5 text-base sm:text-xl font-medium text-[#FF2638] flex items-center gap-2">
+                <Terminal className="w-4 h-4 shrink-0 text-blue-400" />
                 <span>{t.title}</span>
               </p>
             </div>
@@ -130,12 +134,12 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
             </div>
 
             {/* Biography */}
-            <p className="text-base sm:text-lg text-[#9CA3AF] leading-relaxed max-w-2xl font-normal">
+            <p className="text-sm sm:text-base text-[#9CA3AF] leading-relaxed max-w-2xl font-normal">
               {t.bio}
             </p>
 
             {/* Educational Background Note */}
-            <div className="text-xs text-[#9CA3AF] leading-relaxed max-w-2xl">
+            <div className="text-[11px] sm:text-xs text-[#9CA3AF] leading-relaxed max-w-2xl">
               <span className="text-white font-semibold">
                 {language === 'en' ? 'Education & Training: ' : 'التعليم والتدريب: '}
               </span>
@@ -143,10 +147,10 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
             </div>
 
             {/* Action Buttons: Certifications & Journey */}
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+            <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
                 href="#certifications"
-                className="px-7 py-3.5 rounded-lg text-sm font-bold text-white bg-[#FF2638] hover:bg-[#8D101F] shadow-[0_0_20px_rgba(255,38,56,0.35)] hover:shadow-[0_0_30px_rgba(255,38,56,0.6)] transition-all duration-200 flex items-center gap-2"
+                className="px-5 py-2.5 rounded-lg text-xs sm:text-sm font-bold text-white bg-[#FF2638] hover:bg-[#8D101F] shadow-[0_0_16px_rgba(255,38,56,0.3)] hover:shadow-[0_0_24px_rgba(255,38,56,0.5)] transition-all duration-200 flex items-center gap-2"
               >
                 <Shield className="w-4 h-4" />
                 <span>{t.ctaCerts}</span>
@@ -154,10 +158,10 @@ export const Hero: React.FC<HeroProps> = ({ language }) => {
 
               <a
                 href="#journey"
-                className="px-7 py-3.5 rounded-lg text-sm font-bold text-white bg-black/80 hover:bg-zinc-900 border border-zinc-800 hover:border-[#FF2638]/50 transition-all duration-200 flex items-center gap-2 backdrop-blur-sm"
+                className="px-5 py-2.5 rounded-lg text-xs sm:text-sm font-bold text-white bg-black/80 hover:bg-zinc-900 border border-blue-500/30 hover:border-blue-400/70 transition-all duration-200 flex items-center gap-2 backdrop-blur-sm"
               >
                 <span>{t.ctaJourney}</span>
-                <ArrowUpRight className="w-4 h-4 text-[#FF2638]" />
+                <ArrowUpRight className="w-4 h-4 text-blue-400" />
               </a>
             </div>
 

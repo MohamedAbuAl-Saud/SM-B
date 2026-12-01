@@ -41,7 +41,7 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onToggleLanguage }) =>
     window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
 
-    const sections = ['home', 'about', 'journey', 'skills', 'certifications', 'knowledge', 'contact'];
+    const sections = ['home', 'sm-identity', 'about', 'journey', 'skills', 'certifications', 'knowledge', 'contact'];
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -65,22 +65,23 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onToggleLanguage }) =>
     };
   }, []);
 
-  // Removed 'Projects' page completely as requested
   const navLinks = language === 'en' ? [
     { name: 'Home', href: '#home' },
+    { name: 'SM Story', href: '#sm-identity' },
     { name: 'About', href: '#about' },
     { name: 'Journey', href: '#journey' },
-    { name: 'Skills & Logos', href: '#skills' },
+    { name: 'Skills', href: '#skills' },
     { name: 'Certifications', href: '#certifications' },
     { name: 'Knowledge', href: '#knowledge' },
     { name: 'Contact', href: '#contact' },
   ] : [
     { name: 'الرئيسية', href: '#home' },
+    { name: 'قصة SM', href: '#sm-identity' },
     { name: 'عن الباحث', href: '#about' },
     { name: 'المسيرة', href: '#journey' },
-    { name: 'المهارات والشعارات', href: '#skills' },
+    { name: 'المهارات', href: '#skills' },
     { name: 'الشهادات', href: '#certifications' },
-    { name: 'مشاركة المعرفة', href: '#knowledge' },
+    { name: 'المعرفة', href: '#knowledge' },
     { name: 'تواصل', href: '#contact' },
   ];
 
@@ -99,13 +100,11 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onToggleLanguage }) =>
           <a
             href="#home"
             onClick={() => setActiveTab('#home')}
-            className="flex items-center gap-2 sm:gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF2638] rounded-lg shrink-0"
+            className="flex items-center gap-2 sm:gap-2.5 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF2638] rounded-lg shrink-0"
           >
-            <div className="scale-90 sm:scale-100 origin-left rtl:origin-right">
-              <SMLogo size="md" />
-            </div>
+            <SMLogo size="md" />
             <div className="flex flex-col">
-              <span className="text-xs sm:text-base lg:text-lg font-bold tracking-tight text-white transition-colors whitespace-nowrap">
+              <span className="text-xs sm:text-sm lg:text-base font-bold tracking-tight text-white transition-colors whitespace-nowrap">
                 {language === 'en' ? (
                   <>
                     MOHAMED <span className="text-[#FF2638]">ABU AL-SAUD</span>
@@ -116,14 +115,14 @@ export const Navbar: React.FC<NavbarProps> = ({ language, onToggleLanguage }) =>
                   </>
                 )}
               </span>
-              <span className="text-[9px] sm:text-[11px] tracking-widest text-[#9CA3AF] uppercase font-mono-data">
+              <span className="text-[9px] sm:text-[10px] tracking-widest text-blue-400/90 uppercase font-mono-data">
                 SM · CYBERSECURITY
               </span>
             </div>
           </a>
 
-          {/* Zone 2: Desktop Navigation Links (clean page tabs at the top with active red underline) */}
-          <nav className="hidden lg:flex items-center gap-6 text-sm font-medium">
+          {/* Zone 2: Desktop Navigation Links */}
+          <nav className="hidden lg:flex items-center gap-5 text-[13px] font-medium">
             {navLinks.map((link) => {
               const isActive = activeTab === link.href;
               return (

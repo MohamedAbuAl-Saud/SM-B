@@ -9,7 +9,7 @@ interface AboutProps {
 export const About: React.FC<AboutProps> = ({ language }) => {
   const t = {
     en: {
-      kicker: '01 · ABOUT THE RESEARCHER & LEADERSHIP',
+      kicker: '02 · ABOUT THE RESEARCHER & LEADERSHIP',
       title: 'Curiosity, Discipline, and Purpose',
       quote: 'Knowledge is not power until it is applied, shared, and tested in real scenarios.',
       p1: 'My full name is Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli (also known online as Mohamed Abualsaud, Mohamed Abualsaud SM, Mohamed SM, and Cyber security SM). I am a 16-year-old cybersecurity researcher and student from Egypt, operating under official handle @A_Y_TR. My journey into cybersecurity began five years ago, driven by curiosity, determination, and a relentless focus on mastering digital systems.',
@@ -38,7 +38,7 @@ export const About: React.FC<AboutProps> = ({ language }) => {
       aiMalwareDesc: 'Developed experimental PoC malware integrated with AI models to test attack vectors, analyze AI threat mechanics, and engineer effective defensive countermeasures.'
     },
     ar: {
-      kicker: '01 · عن الباحث الأمني والمسيرة القيادية',
+      kicker: '02 · عن الباحث الأمني والمسيرة القيادية',
       title: 'الشغف، الانضباط، والغاية القيادية',
       quote: 'المعرفة ليست قوة إلا عندما تُطبّق وتُشارك وتُختبر في بيئات حقيقية.',
       p1: 'اسمي الكامل محمد أبو السعود عزت أبو السعود الخولي (Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli — والمعروف رقمياً بـ Mohamed Abualsaud SM وMohamed SM وCyber security SM)، عمري 16 عاماً، باحث وطالب في مجالات الأمن السيبراني من مصر، وتحت المعرّف الرسمي A_Y_TR@. بدأت رحلتي في الأمن السيبراني منذ خمس سنوات، مدفوعاً بالفضول والإصرار وفهم كيفية عمل الأنظمة وحمايتها.',
@@ -69,26 +69,26 @@ export const About: React.FC<AboutProps> = ({ language }) => {
   }[language];
 
   return (
-    <section id="about" className="py-24 bg-transparent relative border-t border-zinc-900 overflow-hidden">
+    <section id="about" className="py-14 sm:py-16 bg-transparent relative border-t border-zinc-900 overflow-hidden">
       <div
-        className="absolute top-1/2 left-0 w-80 h-80 rounded-full pointer-events-none"
-        style={{ background: 'radial-gradient(circle, rgba(255,38,56,0.06) 0%, transparent 70%)' }}
+        className="absolute top-1/2 left-0 w-72 h-72 rounded-full pointer-events-none"
+        style={{ background: 'radial-gradient(circle, rgba(59,130,246,0.06) 0%, transparent 70%)' }}
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="flex flex-col mb-12">
-          <span className="text-xs font-mono-data tracking-widest text-[#FF2638] uppercase font-bold flex items-center gap-2">
-            <Crown className="w-4 h-4 text-[#FF2638]" />
+        <div className="flex flex-col mb-8">
+          <span className="text-[11px] font-mono-data tracking-widest text-[#FF2638] uppercase font-bold flex items-center gap-2">
+            <Crown className="w-3.5 h-3.5 text-blue-400" />
             <span>{t.kicker}</span>
           </span>
-          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-white mt-2">
+          <h2 className="text-xl sm:text-3xl font-bold tracking-tight text-white mt-1.5">
             {t.title}
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-12">
           
           {/* Visual: Research Illustration */}
           <div className="lg:col-span-5 order-2 lg:order-1">

@@ -12,14 +12,14 @@ export const JourneyTimeline: React.FC<JourneyTimelineProps> = ({ language }) =>
 
   const t = {
     en: {
-      kicker: '02 · 5-YEAR TRAJECTORY',
+      kicker: '03 · 5-YEAR TRAJECTORY',
       title: 'My Journey Through Cybersecurity',
       subtitle: 'A continuous, self-driven trajectory starting five years ago and evolving into Red Team operations.',
       skillsHeader: 'Competencies & Tools Explored:',
       currentStatus: 'CURRENT FOCUS',
     },
     ar: {
-      kicker: '02 · مسيرة 5 سنوات متواصلة',
+      kicker: '03 · مسيرة 5 سنوات متواصلة',
       title: 'رحلتي في عالم الأمن السيبراني',
       subtitle: 'مسار تعلم ذاتي مستمر بدأ قبل خمس سنوات وتطور نحو التخصص في عمليات الفريق الأحمر.',
       skillsHeader: 'الكفاءات والأدوات المستكشفة:',
@@ -28,22 +28,22 @@ export const JourneyTimeline: React.FC<JourneyTimelineProps> = ({ language }) =>
   }[language];
 
   return (
-    <section id="journey" className="py-24 bg-transparent relative border-t border-zinc-900 overflow-hidden">
+    <section id="journey" className="py-14 sm:py-16 bg-transparent relative border-t border-zinc-900 overflow-hidden">
       {/* AI Background image overlay */}
-      <div className="absolute inset-0 pointer-events-none z-0 opacity-15 bg-cover bg-center" style={{ backgroundImage: "url('/journey_timeline_cyber_bg_1794434159318.jpg')" }}>
-        <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/45 to-black/75" />
+      <div className="absolute inset-0 pointer-events-none z-0 opacity-22 bg-cover bg-center" style={{ backgroundImage: "url('/journey_timeline_cyber_bg_1794434159318.jpg')" }}>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/70" />
       </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
-        <div className="flex flex-col mb-12">
-          <span className="text-xs font-mono-data tracking-widest text-[#FF2638] uppercase font-bold">
+        <div className="flex flex-col mb-8">
+          <span className="text-[11px] font-mono-data tracking-widest text-[#FF2638] uppercase font-bold">
             {t.kicker}
           </span>
-          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-white mt-2">
+          <h2 className="text-xl sm:text-3xl font-bold tracking-tight text-white mt-1.5">
             {t.title}
           </h2>
-          <p className="mt-2 text-sm sm:text-base text-[#9CA3AF] max-w-2xl">
+          <p className="mt-1.5 text-xs sm:text-sm text-[#9CA3AF] max-w-2xl">
             {t.subtitle}
           </p>
         </div>
@@ -94,25 +94,25 @@ export const JourneyTimeline: React.FC<JourneyTimelineProps> = ({ language }) =>
         {(() => {
           const active = timelineMilestones[selectedMilestone];
           return (
-            <div className="p-6 sm:p-10 rounded-2xl cyber-glass-box relative overflow-hidden">
+            <div className="p-5 sm:p-7 rounded-2xl cyber-glass-box relative overflow-hidden">
               <div
-                className="absolute -top-24 -right-24 w-72 h-72 rounded-full pointer-events-none"
-                style={{ background: 'radial-gradient(circle, rgba(255,38,56,0.12) 0%, transparent 70%)' }}
+                className="absolute -top-24 -right-24 w-64 h-64 rounded-full pointer-events-none"
+                style={{ background: 'radial-gradient(circle, rgba(59,130,246,0.12) 0%, rgba(255,38,56,0.08) 50%, transparent 72%)' }}
               />
 
-              <div className="relative z-10 flex flex-col space-y-5">
+              <div className="relative z-10 flex flex-col space-y-4">
                 <div className="flex items-center gap-3">
-                  <span className="px-3 py-1 rounded bg-[#FF2638]/20 border border-[#FF2638]/40 text-xs font-bold text-[#FF2638] font-mono-data">
+                  <span className="px-2.5 py-0.5 rounded bg-[#FF2638]/20 border border-[#FF2638]/40 text-[11px] font-bold text-[#FF2638] font-mono-data">
                     {language === 'en' ? active.period : active.periodAr}
                   </span>
-                  <span className="text-xs text-[#9CA3AF] font-mono-data">
+                  <span className="text-[11px] text-blue-400 font-mono-data">
                     {selectedMilestone === 4
                       ? (language === 'en' ? '· Present Trajectory (Year 5)' : '· المسار الحالي (السنة الخامسة)')
                       : (language === 'en' ? '· Learning Phase' : '· مرحلة التعلم والاستكشاف')}
                   </span>
                 </div>
 
-                <h3 className="text-xl sm:text-3xl font-bold text-white">
+                <h3 className="text-lg sm:text-2xl font-bold text-white">
                   {language === 'en' ? active.title : active.titleAr}
                 </h3>
 

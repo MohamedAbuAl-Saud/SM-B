@@ -85,28 +85,28 @@ export const Contact: React.FC<ContactProps> = ({ language }) => {
   }[language];
 
   return (
-    <section id="contact" className="py-24 bg-transparent relative border-t border-zinc-900 overflow-hidden">
+    <section id="contact" className="py-14 sm:py-16 bg-transparent relative border-t border-zinc-900 overflow-hidden">
       {/* AI Background image overlay */}
-      <div className="absolute inset-0 pointer-events-none z-0 opacity-18 bg-cover bg-center" style={{ backgroundImage: "url('/contact_cyber_bg_1794434214362.jpg')" }}>
-        <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/50 to-black/75" />
+      <div className="absolute inset-0 pointer-events-none z-0 opacity-25 bg-cover bg-center" style={{ backgroundImage: "url('/contact_cyber_bg_1794434214362.jpg')" }}>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/70" />
       </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
-        <div className="flex flex-col mb-12">
-          <span className="text-xs font-mono-data tracking-widest text-[#FF2638] uppercase font-bold">
+        <div className="flex flex-col mb-8">
+          <span className="text-[11px] font-mono-data tracking-widest text-[#FF2638] uppercase font-bold">
             {t.kicker}
           </span>
-          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-white mt-2">
+          <h2 className="text-xl sm:text-3xl font-bold tracking-tight text-white mt-1.5">
             {t.title}
           </h2>
-          <p className="mt-2 text-sm sm:text-base text-[#9CA3AF] max-w-2xl">
+          <p className="mt-1.5 text-xs sm:text-sm text-[#9CA3AF] max-w-2xl">
             {t.subtitle}
           </p>
         </div>
 
         {/* 5 Cards: Telegram, TikTok, GitHub, TryHackMe, WhatsApp on Pure Black */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
           
           {/* Telegram */}
           <div className="p-6 rounded-2xl cyber-glass-box flex flex-col justify-between group">

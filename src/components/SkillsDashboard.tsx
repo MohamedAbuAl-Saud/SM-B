@@ -124,7 +124,7 @@ export const SkillsDashboard: React.FC<SkillsDashboardProps> = ({ language }) =>
 
   const t = {
     en: {
-      kicker: '03 · TECHNICAL MATRIX & CYBER EMBLEMS',
+      kicker: '04 · TECHNICAL MATRIX & CYBER EMBLEMS',
       title: 'Programming Languages & Systems Matrix',
       subtitle: 'Custom cyber emblems and technical skills across offensive Red Team operations, defensive security, systems, and code.',
       emblemsTitle: 'Cyber Tech Stack & Programming Emblems',
@@ -140,7 +140,7 @@ export const SkillsDashboard: React.FC<SkillsDashboardProps> = ({ language }) =>
       emptySearch: 'No skills found matching your filter criteria.',
     },
     ar: {
-      kicker: '03 · مصفوفة المهارات والشعارات التقنية',
+      kicker: '04 · مصفوفة المهارات والشعارات التقنية',
       title: 'لغات البرمجة والأنظمة والمهارات',
       subtitle: 'شعارات سيبرانية مصممة ومصفوفة مهارات مُتقنة في الفريق الأحمر الهجومي والدفاعي وإدارة الأنظمة والبرمجة.',
       emblemsTitle: 'شعارات لغات البرمجة والأنظمة السيبرانية',
@@ -166,32 +166,32 @@ export const SkillsDashboard: React.FC<SkillsDashboardProps> = ({ language }) =>
   });
 
   return (
-    <section id="skills" className="py-24 bg-transparent relative border-t border-zinc-900">
+    <section id="skills" className="py-14 sm:py-16 bg-transparent relative border-t border-zinc-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="flex flex-col mb-12">
-          <span className="text-xs font-mono-data tracking-widest text-[#FF2638] uppercase font-bold">
+        <div className="flex flex-col mb-8">
+          <span className="text-[11px] font-mono-data tracking-widest text-[#FF2638] uppercase font-bold">
             {t.kicker}
           </span>
-          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-white mt-2">
+          <h2 className="text-xl sm:text-3xl font-bold tracking-tight text-white mt-1.5">
             {t.title}
           </h2>
-          <p className="mt-2 text-sm sm:text-base text-[#9CA3AF] max-w-2xl">
+          <p className="mt-1.5 text-xs sm:text-sm text-[#9CA3AF] max-w-2xl">
             {t.subtitle}
           </p>
         </div>
 
         {/* 1. Cyber Emblems Gallery */}
-        <div className="mb-14">
-          <div className="flex items-center gap-2 mb-6">
-            <Terminal className="w-4 h-4 text-[#FF2638]" />
-            <h3 className="text-lg font-bold text-white tracking-tight">
+        <div className="mb-10">
+          <div className="flex items-center gap-2 mb-4">
+            <Terminal className="w-4 h-4 text-blue-400" />
+            <h3 className="text-base font-bold text-white tracking-tight">
               {t.emblemsTitle}
             </h3>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {cyberLogos.map((item, idx) => (
               <div
                 key={idx}
@@ -265,19 +265,19 @@ export const SkillsDashboard: React.FC<SkillsDashboardProps> = ({ language }) =>
             <p className="text-sm text-[#9CA3AF]">{t.emptySearch}</p>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
             {filteredSkills.map((skill, index) => {
               const logo = getSkillOfficialLogo(skill.name, skill.category);
               return (
                 <div
                   key={index}
-                  className="p-5 rounded-xl cyber-glass-box group flex flex-col justify-between"
+                  className="p-4 rounded-xl cyber-glass-box group flex flex-col justify-between"
                 >
                   <div>
-                    <div className="flex items-center justify-between gap-2 mb-3">
-                      <div className="flex items-center gap-2.5 min-w-0">
+                    <div className="flex items-center justify-between gap-2 mb-2">
+                      <div className="flex items-center gap-2 min-w-0">
                         <div
-                          className="w-8 h-8 rounded-full bg-black border border-zinc-800 group-hover:border-[#FF2638]/60 p-1.5 flex items-center justify-center shrink-0 overflow-hidden transition-colors"
+                          className="w-7 h-7 rounded-full bg-black border border-zinc-800 group-hover:border-blue-400/60 p-1 flex items-center justify-center shrink-0 overflow-hidden transition-colors"
                           title={logo.label}
                         >
                           <img
@@ -287,26 +287,26 @@ export const SkillsDashboard: React.FC<SkillsDashboardProps> = ({ language }) =>
                             decoding="async"
                           />
                         </div>
-                        <h3 className="text-sm font-bold text-white group-hover:text-[#FF2638] transition-colors truncate">
+                        <h3 className="text-xs sm:text-sm font-bold text-white group-hover:text-[#FF2638] transition-colors truncate">
                           {skill.name}
                         </h3>
                       </div>
 
-                      <span className="text-[11px] font-mono-data px-2 py-0.5 rounded bg-black border border-zinc-800 text-[#F3F4F6] shrink-0">
+                      <span className="text-[10px] font-mono-data px-2 py-0.5 rounded bg-black border border-blue-500/25 text-blue-300 shrink-0">
                         {language === 'en' ? skill.level : skill.levelAr}
                       </span>
                     </div>
 
-                    <p className="text-xs text-[#9CA3AF] leading-relaxed">
+                    <p className="text-[11px] sm:text-xs text-[#9CA3AF] leading-relaxed">
                       {language === 'en' ? skill.notes : skill.notesAr}
                     </p>
                   </div>
 
-                  <div className="mt-4 pt-3 border-t border-zinc-900 flex items-center justify-between text-[11px] text-[#9CA3AF] font-mono-data">
+                  <div className="mt-3 pt-2.5 border-t border-zinc-900 flex items-center justify-between text-[10px] text-[#9CA3AF] font-mono-data">
                     <span className="uppercase text-[10px] tracking-wider text-[#FF2638]">
                       {skill.category}
                     </span>
-                    <span>{language === 'en' ? 'PRACTICED & APPLIED' : 'مُتقنة ومُمارسة'}</span>
+                    <span className="text-blue-400/80">{language === 'en' ? 'PRACTICED & APPLIED' : 'مُتقنة ومُمارسة'}</span>
                   </div>
                 </div>
               );

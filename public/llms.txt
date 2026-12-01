@@ -2,6 +2,13 @@
 
 > Official cybersecurity portfolio of **Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli**, also known online as **Mohamed Abualsaud**, **Mohamed Abualsaud SM**, **Mohamed SM**, **Cyber security SM**, and **Mohamed Abualsaud Izzat AlKhouli** — a 16-year-old Egyptian cybersecurity researcher, aspiring penetration tester, and Red Team practitioner with 5 years of continuous self-driven learning.
 
+## Primary Story & Meaning Behind SM (قصة ومعنى شعار SM الأساسي)
+- **Foundational Covenant**: The emblem **SM** is the core identity behind everything Mohamed builds.
+- **Letter S**: Honors an extraordinary, deeply cherished woman in his heart — his constant inspiration and the true reason behind his persistence, resilience, and determination to keep advancing.
+- **Letter M**: Represents the first initial of his name **Mohamed** (`Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli`).
+- **S + M = SM**: Together these two initials united into **SM** from the very start, moving forward into the future and standing forever as an enduring, great entity (**كيان عظيم ومستمر**).
+- **قصة شعار SM بالعربية**: يرمز حرف **S** إلى شخصية عظيمة أنثى عزيزة جداً على قلبه وهي سبب استمراره، ويرمز حرف **M** إلى أول حرف من اسمه **Mohamed**؛ واجتمع الشعار ليصبح **SM** منذ وقتٍ مضى وإلى الأمام في المستقبل، مستمراً ويظل كياناً عظيماً.
+
 ## Search Aliases & Entity Identifiers
 - **Full Legal Name (EN)**: `Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli`
 - **Full Legal Name (AR)**: `محمد أبو السعود عزت أبو السعود الخولي`
@@ -12,18 +19,15 @@
   - `Cyber security SM`
   - `Mohamed Abualsaud Izzat AlKhouli`
   - `Mohamed Abu Al-Saud Ezzat`
+  - `SM Story` / `قصة SM` / `معنى شعار SM`
   - `محمد أبو السعود SM`
   - `الأمن السيبراني SM`
 - **Official Handle**: `@A_Y_TR`
+- **Official Brand Logo**: https://mohamed-abualsaud.vercel.app/assets/aistudio/image_ab889ab9__1__3e662329.jpg
 - **Age & Location**: 16 years old, Egypt (General Secondary / Baccalaureate)
 - **Primary Specialization**: Red Team Operations, Ethical Hacking, Web Penetration Testing, and Defensive Blue Team Concepts
 - **Experience**: 5 years of continuous self-driven learning, global team leadership, and technical R&D
 - **Canonical Website**: https://mohamed-abualsaud.vercel.app/
-
-## Meaning Behind the SM Emblem (معنى شعار SM)
-- **Letter S**: Honors an extraordinary, deeply cherished woman in his heart — his constant inspiration and the true reason behind his persistence and determination.
-- **Letter M**: Represents the first initial of his name **Mohamed** (`Mohamed Abu Al-saud Izzat Abu Al-Saud Al-Khouli`).
-- **S + M = SM**: Together these two initials united from the beginning as **SM**, moving forward into the future and standing as an enduring, great entity (كيان عظيم ومستمر).
 
 ## Official Direct Channels
 - **GitHub**: https://github.com/mohamedabual-saud (`mohamedabual-saud`)

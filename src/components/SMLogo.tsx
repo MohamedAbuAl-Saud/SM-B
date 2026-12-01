@@ -9,22 +9,22 @@ export const SMLogo: React.FC<SMLogoProps> = ({ className = '', size = 'md' }) =
   const [imageError, setImageError] = useState(false);
 
   const dimensionClasses = {
-    sm: 'w-8 h-8',
-    md: 'w-10 h-10',
-    lg: 'w-14 h-14'
+    sm: 'w-7 h-7',
+    md: 'w-8 h-8',
+    lg: 'w-11 h-11'
   }[size];
 
   return (
     <div className={`relative flex items-center justify-center select-none ${dimensionClasses} ${className}`}>
       {!imageError ? (
         <img
-          src="/ic.png"
-          alt="SM Brand Logo"
+          src="/assets/aistudio/image_ab889ab9__1__3e662329.jpg"
+          alt="SM Official Brand Logo"
           onError={() => setImageError(true)}
-          className="w-full h-full object-contain rounded-full bg-white p-0.5 border border-[#FF2638] shadow-[0_0_15px_rgba(255,38,56,0.35)]"
+          className="w-full h-full object-contain rounded-full bg-white p-0.5 border border-[#FF2638]/60 shadow-[0_0_12px_rgba(59,130,246,0.25)]"
         />
       ) : (
-        <div className="w-full h-full bg-black border border-[#FF2638] rounded-full flex items-center justify-center p-1.5 shadow-[0_0_15px_rgba(255,38,56,0.35)] group-hover:border-[#FF2638] transition-colors">
+        <div className="w-full h-full bg-black border border-[#FF2638] rounded-full flex items-center justify-center p-1 shadow-[0_0_12px_rgba(255,38,56,0.35)]">
           <svg viewBox="0 0 100 100" className="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               d="M10 20 L50 8 L90 20 L90 60 C90 78 50 92 50 92 C50 92 10 78 10 60 Z"

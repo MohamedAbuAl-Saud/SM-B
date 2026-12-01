@@ -280,10 +280,10 @@ export const Cyber3DBackground: React.FC = () => {
         const isCore = a >= 16;
         const isStrut = a < 8 && b >= 8 && b < 16;
         ctx.strokeStyle = isCore
-          ? 'rgba(255, 255, 255, 0.26)'
+          ? 'rgba(96, 165, 250, 0.34)'
           : isStrut
-          ? 'rgba(255, 38, 56, 0.18)'
-          : 'rgba(255, 38, 56, 0.36)';
+          ? 'rgba(59, 130, 246, 0.18)'
+          : 'rgba(255, 38, 56, 0.34)';
         ctx.lineWidth = isCore ? 1 : 1.25;
         ctx.beginPath();
         ctx.moveTo(pa.x, pa.y);
@@ -360,7 +360,7 @@ export const Cyber3DBackground: React.FC = () => {
       });
 
       [projRing1, projRing2].forEach((ring, idx) => {
-        ctx.strokeStyle = idx === 0 ? 'rgba(255, 38, 56, 0.25)' : 'rgba(255, 255, 255, 0.16)';
+        ctx.strokeStyle = idx === 0 ? 'rgba(255, 38, 56, 0.25)' : 'rgba(59, 130, 246, 0.22)';
         ctx.lineWidth = 1;
         ctx.beginPath();
         for (let i = 0; i < ring.length; i++) {
@@ -407,7 +407,7 @@ export const Cyber3DBackground: React.FC = () => {
         ctx.strokeStyle = isInner
           ? 'rgba(255, 38, 56, 0.32)'
           : isConnector
-          ? 'rgba(255, 255, 255, 0.14)'
+          ? 'rgba(96, 165, 250, 0.2)'
           : 'rgba(255, 38, 56, 0.18)';
         ctx.lineWidth = isInner ? 1.1 : 0.9;
         ctx.beginPath();
@@ -429,7 +429,12 @@ export const Cyber3DBackground: React.FC = () => {
         const py = height * 0.5 + (pt.y * height * 0.55) / pt.z + pointer.y * 15;
         if (px < 0 || px > width || py < 0 || py > height) continue;
         const alpha = Math.max(0.08, (1.1 - pt.z) * 0.45);
-        ctx.fillStyle = i % 3 === 0 ? `rgba(255, 38, 56, ${alpha.toFixed(2)})` : `rgba(255, 255, 255, ${(alpha * 0.65).toFixed(2)})`;
+        ctx.fillStyle =
+          i % 4 === 0
+            ? `rgba(255, 38, 56, ${alpha.toFixed(2)})`
+            : i % 4 === 1
+            ? `rgba(96, 165, 250, ${(alpha * 0.85).toFixed(2)})`
+            : `rgba(255, 255, 255, ${(alpha * 0.65).toFixed(2)})`;
         ctx.fillRect(px, py, 1.8, 1.8);
       }
 

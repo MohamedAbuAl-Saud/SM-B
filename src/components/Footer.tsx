@@ -32,17 +32,17 @@ export const Footer: React.FC<FooterProps> = ({ language }) => {
   }[language];
 
   return (
-    <footer className="bg-black/90 border-t border-zinc-900 py-14 relative z-10 overflow-hidden">
+    <footer className="bg-black/90 border-t border-zinc-900 py-10 relative z-10 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Footer Row */}
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-zinc-900">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-zinc-900">
           
           {/* Identity & Logo */}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3.5">
             <SMLogo size="lg" />
             <div>
-              <div className="text-base sm:text-lg font-bold text-white tracking-tight">
+              <div className="text-sm sm:text-base font-bold text-white tracking-tight">
                 {language === 'en' ? (
                   <>
                     MOHAMED <span className="text-[#FF2638]">ABU AL-SAUD IZZAT ABU AL-SAUD AL-KHOULI</span>
@@ -53,10 +53,10 @@ export const Footer: React.FC<FooterProps> = ({ language }) => {
                   </>
                 )}
               </div>
-              <div className="text-xs text-[#FF2638] font-mono-data font-medium mt-0.5">
+              <div className="text-[11px] text-blue-400 font-mono-data font-medium mt-0.5">
                 {t.title}
               </div>
-              <div className="text-xs text-[#9CA3AF] mt-1 italic">
+              <div className="text-[11px] text-[#9CA3AF] mt-1 italic">
                 "{t.tagline}"
               </div>
             </div>

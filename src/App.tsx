@@ -66,13 +66,13 @@ export default function App() {
         {/* 1. Hero / Main Identity */}
         <Hero language={language} />
 
-        {/* 2. About Me / Personal Biography */}
-        <About language={language} />
-
-        {/* SM Emblem Meaning & Origin */}
+        {/* 2. Primary Identity Story: SM Emblem Meaning & Origin */}
         <SMIdentity language={language} />
 
-        {/* 3. My Journey / 5-Year Progression Timeline */}
+        {/* 3. About Me / Personal Biography */}
+        <About language={language} />
+
+        {/* 4. My Journey / 5-Year Progression Timeline */}
         <JourneyTimeline language={language} />
 
         {/* 4. Skills Dashboard / Technical Matrix */}
